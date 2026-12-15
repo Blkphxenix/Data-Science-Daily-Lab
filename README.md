@@ -2,17 +2,18 @@
 
 ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat)
 ![License](https://img.shields.io/badge/license-MIT-E60012?style=flat)
-![Focus](https://img.shields.io/badge/focus-EDA%20%7C%20ETL%20%7C%20SQL%20%7C%20ML%20%7C%20BI-181717?style=flat)
+![Focus](https://img.shields.io/badge/focus-EDA%20%7C%20ETL%20%7C%20IT%20%7C%20SQL%20%7C%20ML%20%7C%20BI-181717?style=flat)
 
-Repositorio continuo de casos prácticos de **Ciencia de Datos, SQL Analítico, ETL y Business Intelligence** desarrollados por **Julián E. De La Cruz (`@Blkphxenix`)**.
+Repositorio continuo de casos prácticos de **Ciencia de Datos, Operaciones IT, SQL Analítico, ETL y Business Intelligence** desarrollados por **Julián E. De La Cruz (`@Blkphxenix`)**.
 
-Los proyectos rotan automáticamente entre cinco áreas técnicas:
+Los proyectos rotan automáticamente entre seis áreas técnicas:
 
 1. **Exploratory Data Analysis (EDA)** — Distribuciones estadísticas, retención por cohortes y análisis de correlaciones (`Python`, `Pandas`, `Seaborn`).
 2. **Automated ETL & Data Quality** — Limpieza programática, validación de esquemas y tratamiento de anomalías en datos transaccionales.
-3. **Relational SQL Analytics** — Esquemas relacionales, `CTEs`, *Window Functions*, segmentación RFM y métricas operativas.
-4. **Applied Machine Learning** — Clasificación, regresión, *clustering* y *forecasting* con métricas orientadas a negocio.
-5. **Business Intelligence & Star Schema** — Modelado dimensional (*Star Schema*) y diseño de indicadores `DAX`.
+3. **IT Operations, Infrastructure & Systems** — Automatización SysAdmin (`PowerShell`, `Python`), telemetría de servidores y redes, análisis de logs/seguridad y métricas ITSM (`SLA`, `MTTR`, gestión de incidentes).
+4. **Relational SQL Analytics** — Esquemas relacionales, `CTEs`, *Window Functions*, segmentación RFM y métricas operativas.
+5. **Applied Machine Learning** — Clasificación, regresión, *clustering* y *forecasting* con métricas orientadas a negocio.
+6. **Business Intelligence & Star Schema** — Modelado dimensional (*Star Schema*) y diseño de indicadores `DAX`.
 
 ---
 
