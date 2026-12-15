@@ -21,6 +21,7 @@ Los proyectos rotan automáticamente entre cinco áreas técnicas:
 | # | Fecha | Caso de Estudio | Área | Stack | Hallazgo Principal |
 | :-: | :---: | :--- | :--- | :--- | :--- |
 | **01** | `2026-12-14` | [B2B SaaS Customer Churn & Revenue Retention EDA](./projects/2026-12-14-saas-customer-churn-eda/) | `EDA` | `Python` · `Pandas` | Facturación mensual presenta **36.64%** de churn (**2.97×** anual); superar **45%** de adopción reduce la fuga de **57.69%** a **22.65%**. |
+| **02** | `2026-12-15` | [E-Commerce Order & Payment Reconciliation ETL](./projects/2026-12-15-ecommerce-orders-etl-quality/) | `ETL` | `Python` · `Pandas` | De **780** filas crudas se depuraron **30** duplicados y **114** anomalías; aislar **14** *outliers* evitó **$210,121.56** de ingresos fantasma (`$184,392.23` netos). |
 
 ---
 
