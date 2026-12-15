@@ -1,42 +1,38 @@
-# 📊 B2B SaaS Customer Churn & Revenue Retention EDA
+# B2B SaaS Customer Churn & Revenue Retention EDA
 
-![Track](https://img.shields.io/badge/Track-01%20%C2%B7%20Exploratory%20Data%20Analysis-38BDF8?style=flat-square)
-![Stack](https://img.shields.io/badge/Stack-Python%20%7C%20Pandas%20%7C%20Statistical%20EDA-F59E0B?style=flat-square)
-![Records](https://img.shields.io/badge/Sample-n%20%3D%20600%20Accounts-10B981?style=flat-square)
+![Track](https://img.shields.io/badge/track-EDA-E60012?style=flat)
+![Stack](https://img.shields.io/badge/python-Pandas-3776AB?style=flat)
+![Sample](https://img.shields.io/badge/sample-600%20accounts-181717?style=flat)
 
-## 🎯 Business Context
+## Contexto del Problema
 
-Subscription businesses often track top-line **Logo Churn** while overlooking **Revenue Churn (MRR at Risk)** and early-onboarding activation thresholds. This study analyzes **600 B2B SaaS customer accounts** (`$182,612.50` in Monthly Recurring Revenue) across `Starter`, `Growth`, and `Enterprise` tiers to isolate the operational drivers of customer attrition.
-
-<div align="center">
-  <img src="./assets/analysis-chart.svg" alt="B2B SaaS Customer Churn & Revenue Retention Diagnostics" width="100%" />
-</div>
+En modelos de suscripción B2B, analizar únicamente la cancelación de cuentas (*Logo Churn*) oculta el impacto real sobre los ingresos recurrentes mensuales (**MRR en riesgo**) y los umbrales tempranos de activación de producto. Este análisis examina **600 cuentas SaaS** (`$182,612.50/mes` en MRR) distribuidas en planes `Starter`, `Growth` y `Enterprise` para identificar los factores operativos detrás de la pérdida de clientes.
 
 ---
 
-## 📈 Key Quantitative Findings
+## Resultados Cuantitativos
 
-| Dimension / Segment | Sample (`n`) | Churn Rate | Strategic Interpretation |
+| Dimensión / Segmento | Muestra (`n`) | Tasa de Churn | Lectura Analítica |
 | :--- | :---: | :---: | :--- |
-| **Overall Portfolio** | `600` | **`24.17%`** (`145`) | **`$33,617.50/mo` MRR lost** (`18.41%` revenue churn vs `24.17%` logo churn). |
-| **Monthly vs. Annual Billing** | `292` / `308` | **`36.64%`** vs **`12.34%`** | Monthly subscribers churn at **2.97×** the rate of annual contracts. |
-| **Feature Adoption (`<45%` vs `≥45%`)** | `78` / `522` | **`57.69%`** vs **`22.65%`** | Crossing **45% feature adoption** reduces churn risk by **2.55×**. |
-| **Early Onboarding (`1–6 mo` vs `25+ mo`)** | `103` / `143` | **`48.54%`** vs **`11.89%`** | **Onboarding cliff** in months 1–6 accounts for the steepest attrition drop. |
-| **Plan Tier (`Starter` / `Growth` / `Enterprise`)** | `244` / `227` / `129` | `29.10%` / `25.11%` / **`13.18%`** | Enterprise accounts retain at **`86.82%`**, buffering net revenue retention. |
+| **Portafolio Total** | `600` | **`24.17%`** (`145`) | **`$33,617.50/mes` de MRR perdido** (`18.41%` de churn sobre ingresos). |
+| **Facturación Mensual vs. Anual** | `292` / `308` | **`36.64%`** vs **`12.34%`** | Los contratos mensuales cancelan a **2.97×** la tasa de los anuales. |
+| **Adopción (`<45%` vs `>=45%`)** | `78` / `522` | **`57.69%`** vs **`22.65%`** | Superar el umbral del **45% de adopción** reduce el riesgo en **2.55×**. |
+| **Antigüedad (`1–6m` vs `25m+`)** | `103` / `143` | **`48.54%`** vs **`11.89%`** | La mayor caída ocurre durante los primeros 6 meses de *onboarding*. |
+| **Nivel de Plan (`Starter` / `Growth` / `Enterprise`)** | `244` / `227` / `129` | `29.10%` / `25.11%` / **`13.18%`** | El segmento `Enterprise` retiene al **`86.82%`**, amortiguando el MRR neto. |
 
 ---
 
-## 💡 Recommended Executive Actions
+## Recomendaciones Operativas
 
-1. **90-Day Activation Playbook (`45%` Adoption Milestone):** Trigger automated CSM outreach when accounts remain below `45%` feature adoption or log `≥ 5` support tickets during their first 90 days.
-2. **Annual Billing Migration Incentive:** Offer a 15% annual prepayment discount at month 3 for high-usage `Starter` and `Growth` accounts to shift cohorts from the `36.64%` monthly risk bucket to the `12.34%` annual retention tier.
+1. **Alerta temprana de activación (`< 45%` adopción en primeros 90 días):** Priorizar acompañamiento técnico cuando una cuenta permanezca bajo `45%` de adopción funcional o acumule `>= 5` tickets de soporte en el primer trimestre.
+2. **Migración de planes mensuales a anuales:** Incentivar el paso a facturación anual a partir del tercer mes en cuentas `Starter` y `Growth` activas para moverlas del segmento de riesgo (`36.64%`) al nivel de retención anual (`12.34%`).
 
 ---
 
-## ⚙️ Reproducibility
+## Ejecución
 
-- **Dataset:** `./data/saas_customers_2026.csv` (`600` rows × `9` variables)
-- **Pipeline:** `./churn_eda_pipeline.py`
+- **Dataset:** `./data/saas_customers_2026.csv` (`600` registros × `9` variables)
+- **Script:** `./churn_eda_pipeline.py`
 
 ```bash
 python churn_eda_pipeline.py

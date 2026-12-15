@@ -1,39 +1,29 @@
-<div align="center">
-  <img src="./assets/lab-banner.svg" alt="Data Science & BI Daily Lab — @Blkphxenix" width="100%" />
+# Data Science Daily Lab
 
-  <br />
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat)
+![License](https://img.shields.io/badge/license-MIT-E60012?style=flat)
+![Focus](https://img.shields.io/badge/focus-EDA%20%7C%20ETL%20%7C%20SQL%20%7C%20ML%20%7C%20BI-181717?style=flat)
 
-  <p>
-    <img src="https://img.shields.io/badge/Cadence-Daily%20Case%20Studies-F59E0B?style=for-the-badge" alt="Daily Cadence" />
-    <img src="https://img.shields.io/badge/Focus-EDA%20%7C%20ETL%20%7C%20SQL%20%7C%20ML%20%7C%20BI-38BDF8?style=for-the-badge" alt="5-Pillar Rotation" />
-    <a href="https://github.com/Blkphxenix">
-      <img src="https://img.shields.io/badge/Author-Juli%C3%A1n%20De%20La%20Cruz%20(%40Blkphxenix)-10B981?style=for-the-badge&logo=github" alt="Author" />
-    </a>
-  </p>
-</div>
+Repositorio continuo de casos prácticos de **Ciencia de Datos, SQL Analítico, ETL y Business Intelligence** desarrollados por **Julián E. De La Cruz (`@Blkphxenix`)**.
 
----
+Los proyectos rotan automáticamente entre cinco áreas técnicas:
 
-## 🧪 About This Lab
-
-**Data Science & BI Daily Lab** is a continuously expanding repository of applied analytics case studies authored by **Julián E. De La Cruz Charles (`@Blkphxenix`)**. Projects rotate across five core data disciplines:
-
-1. **01 · Exploratory Data Analysis (EDA)** — Statistical distributions, cohort retention, and visual storytelling (`Python`, `Pandas`, `Seaborn`).
-2. **02 · Automated ETL & Data Hygiene** — Programmatic sanitization, schema enforcement, and anomaly detection on messy operational datasets.
-3. **03 · Relational SQL Analytics** — Dimensional schemas, `CTEs`, *Window Functions*, RFM segmentation, and inventory/revenue diagnostics.
-4. **04 · Applied Machine Learning** — Classification, regression, clustering, and forecasting with business-aligned evaluation metrics.
-5. **05 · Business Intelligence, Star Schema & DAX** — Dimensional fact/dimension modeling, Time Intelligence KPIs, and executive dashboards.
+1. **Exploratory Data Analysis (EDA)** — Distribuciones estadísticas, retención por cohortes y análisis de correlaciones (`Python`, `Pandas`, `Seaborn`).
+2. **Automated ETL & Data Quality** — Limpieza programática, validación de esquemas y tratamiento de anomalías en datos transaccionales.
+3. **Relational SQL Analytics** — Esquemas relacionales, `CTEs`, *Window Functions*, segmentación RFM y métricas operativas.
+4. **Applied Machine Learning** — Clasificación, regresión, *clustering* y *forecasting* con métricas orientadas a negocio.
+5. **Business Intelligence & Star Schema** — Modelado dimensional (*Star Schema*) y diseño de indicadores `DAX`.
 
 ---
 
-## 📚 Case Study Catalog
+## Catálogo de Proyectos
 
-| # | Date | Case Study | Track | Tech Stack | Key Quantitative Finding |
+| # | Fecha | Caso de Estudio | Área | Stack | Hallazgo Principal |
 | :-: | :---: | :--- | :--- | :--- | :--- |
-| **01** | `2026-12-14` | [**B2B SaaS Customer Churn & Revenue Retention EDA**](./projects/2026-12-14-saas-customer-churn-eda/) | `01 · EDA` | `Python` · `Pandas` · `Cohort EDA` | Monthly billing churns at **36.64%** (**2.97×** Annual); crossing **45%** feature adoption cuts churn from **57.69%** to **22.65%**. |
+| **01** | `2026-12-14` | [B2B SaaS Customer Churn & Revenue Retention EDA](./projects/2026-12-14-saas-customer-churn-eda/) | `EDA` | `Python` · `Pandas` | Facturación mensual presenta **36.64%** de churn (**2.97×** anual); superar **45%** de adopción reduce la fuga de **57.69%** a **22.65%**. |
 
 ---
 
-## 📄 License
+## Licencia
 
-Released under the [MIT License](./LICENSE) • **Julián E. De La Cruz Charles (`@Blkphxenix`)**
+Distribuido bajo licencia [MIT](./LICENSE).
