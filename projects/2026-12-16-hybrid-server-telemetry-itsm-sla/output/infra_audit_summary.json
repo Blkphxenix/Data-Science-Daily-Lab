@@ -1,0 +1,195 @@
+﻿{
+    "generated_utc":  "2026-12-16T12:19:29Z",
+    "total_events":  650,
+    "unique_hosts":  16,
+    "sla_breached_count":  183,
+    "sla_compliance_pct":  71.85,
+    "sla_breach_pct":  28.15,
+    "overall_mean_mttr":  377.12,
+    "overall_median_mttr":  241.05,
+    "total_downtime_min":  13146.1,
+    "total_downtime_hrs":  219.1,
+    "auth_anomaly_summary":  {
+                                 "threshold_failed_attempts":  25,
+                                 "flagged_incidents":  108,
+                                 "share_of_fleet_pct":  16.62,
+                                 "edge_or_ad_count":  108,
+                                 "edge_or_ad_share_pct":  100,
+                                 "total_failed_attempts":  5904,
+                                 "mean_failed_attempts":  54.67
+                             },
+    "patch_compliance":  [
+                             {
+                                 "patch_status":  "Compliant",
+                                 "incidents":  361,
+                                 "share_pct":  55.54,
+                                 "sla_breaches":  16,
+                                 "sla_breach_pct":  4.43,
+                                 "mean_mttr_min":  299.75,
+                                 "total_downtime_min":  5122.8,
+                                 "total_downtime_hrs":  85.38
+                             },
+                             {
+                                 "patch_status":  "Pending_Reboot",
+                                 "incidents":  140,
+                                 "share_pct":  21.54,
+                                 "sla_breaches":  50,
+                                 "sla_breach_pct":  35.71,
+                                 "mean_mttr_min":  441.01,
+                                 "total_downtime_min":  3251.2,
+                                 "total_downtime_hrs":  54.19
+                             },
+                             {
+                                 "patch_status":  "Outdated_Critical",
+                                 "incidents":  149,
+                                 "share_pct":  22.92,
+                                 "sla_breaches":  117,
+                                 "sla_breach_pct":  78.52,
+                                 "mean_mttr_min":  504.53,
+                                 "total_downtime_min":  4772.1,
+                                 "total_downtime_hrs":  79.54
+                             }
+                         ],
+    "severity_breakdown":  [
+                               {
+                                   "severity":  "P1_Critical",
+                                   "incidents":  75,
+                                   "sla_target_min":  30,
+                                   "mean_mttr_min":  27.62,
+                                   "p95_mttr_min":  50.3,
+                                   "sla_breaches":  34,
+                                   "sla_breach_pct":  45.33,
+                                   "total_downtime_hrs":  24.34
+                               },
+                               {
+                                   "severity":  "P2_High",
+                                   "incidents":  175,
+                                   "sla_target_min":  120,
+                                   "mean_mttr_min":  106.83,
+                                   "p95_mttr_min":  185.69,
+                                   "sla_breaches":  64,
+                                   "sla_breach_pct":  36.57,
+                                   "total_downtime_hrs":  99.06
+                               },
+                               {
+                                   "severity":  "P3_Medium",
+                                   "incidents":  264,
+                                   "sla_target_min":  480,
+                                   "mean_mttr_min":  355.09,
+                                   "p95_mttr_min":  663.5,
+                                   "sla_breaches":  58,
+                                   "sla_breach_pct":  21.97,
+                                   "total_downtime_hrs":  95.71
+                               },
+                               {
+                                   "severity":  "P4_Low",
+                                   "incidents":  136,
+                                   "sla_target_min":  1440,
+                                   "mean_mttr_min":  960.41,
+                                   "p95_mttr_min":  1868.78,
+                                   "sla_breaches":  27,
+                                   "sla_breach_pct":  19.85,
+                                   "total_downtime_hrs":  0
+                               }
+                           ],
+    "site_network_health":  [
+                                {
+                                    "region_site":  "eu-west-1",
+                                    "incidents":  126,
+                                    "mean_latency_ms":  54.06,
+                                    "p95_latency_ms":  102.32,
+                                    "mean_pkt_loss_pct":  0.84,
+                                    "sla_breach_pct":  15.87,
+                                    "total_downtime_hrs":  33.74
+                                },
+                                {
+                                    "region_site":  "onprem-dc1",
+                                    "incidents":  164,
+                                    "mean_latency_ms":  28.53,
+                                    "p95_latency_ms":  74.44,
+                                    "mean_pkt_loss_pct":  0.47,
+                                    "sla_breach_pct":  18.9,
+                                    "total_downtime_hrs":  48.8
+                                },
+                                {
+                                    "region_site":  "onprem-dc2",
+                                    "incidents":  188,
+                                    "mean_latency_ms":  92.59,
+                                    "p95_latency_ms":  141.42,
+                                    "mean_pkt_loss_pct":  2.08,
+                                    "sla_breach_pct":  52.13,
+                                    "total_downtime_hrs":  78.61
+                                },
+                                {
+                                    "region_site":  "us-east-1",
+                                    "incidents":  172,
+                                    "mean_latency_ms":  27.11,
+                                    "p95_latency_ms":  80.22,
+                                    "mean_pkt_loss_pct":  0.37,
+                                    "sla_breach_pct":  19.77,
+                                    "total_downtime_hrs":  57.95
+                                }
+                            ],
+    "top_5_risk_hosts":  [
+                             {
+                                 "hostname":  "prd-app-04",
+                                 "environment":  "Production",
+                                 "region_site":  "onprem-dc2",
+                                 "server_role":  "AppServer",
+                                 "incidents":  50,
+                                 "outdated_events":  18,
+                                 "sla_breaches":  24,
+                                 "sla_breach_pct":  48,
+                                 "mean_latency_ms":  82.97,
+                                 "total_downtime_min":  1143.7
+                             },
+                             {
+                                 "hostname":  "core-ad-02",
+                                 "environment":  "Production",
+                                 "region_site":  "onprem-dc2",
+                                 "server_role":  "DomainController",
+                                 "incidents":  33,
+                                 "outdated_events":  11,
+                                 "sla_breaches":  21,
+                                 "sla_breach_pct":  63.64,
+                                 "mean_latency_ms":  102.07,
+                                 "total_downtime_min":  1055.9
+                             },
+                             {
+                                 "hostname":  "prd-gw-03",
+                                 "environment":  "Production",
+                                 "region_site":  "onprem-dc2",
+                                 "server_role":  "EdgeGateway",
+                                 "incidents":  45,
+                                 "outdated_events":  14,
+                                 "sla_breaches":  23,
+                                 "sla_breach_pct":  51.11,
+                                 "mean_latency_ms":  103.13,
+                                 "total_downtime_min":  1055.5
+                             },
+                             {
+                                 "hostname":  "prd-app-01",
+                                 "environment":  "Production",
+                                 "region_site":  "us-east-1",
+                                 "server_role":  "AppServer",
+                                 "incidents":  46,
+                                 "outdated_events":  6,
+                                 "sla_breaches":  7,
+                                 "sla_breach_pct":  15.22,
+                                 "mean_latency_ms":  29.28,
+                                 "total_downtime_min":  955.1
+                             },
+                             {
+                                 "hostname":  "prd-db-01",
+                                 "environment":  "Production",
+                                 "region_site":  "us-east-1",
+                                 "server_role":  "Database",
+                                 "incidents":  48,
+                                 "outdated_events":  8,
+                                 "sla_breaches":  6,
+                                 "sla_breach_pct":  12.5,
+                                 "mean_latency_ms":  25.78,
+                                 "total_downtime_min":  874
+                             }
+                         ]
+}
