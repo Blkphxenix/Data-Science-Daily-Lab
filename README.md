@@ -27,6 +27,18 @@ Los proyectos rotan automáticamente entre seis áreas técnicas:
 
 ---
 
+## Ejecución Local
+
+```bash
+git clone https://github.com/Blkphxenix/Data-Science-Daily-Lab.git
+cd Data-Science-Daily-Lab
+pip install -r requirements.txt
+```
+
+Cada caso de estudio dentro de [`projects/`](./projects/) es autocontenido e incluye sus scripts de validación y datasets reproducibles.
+
+---
+
 ## Licencia
 
 Distribuido bajo licencia [MIT](./LICENSE).
