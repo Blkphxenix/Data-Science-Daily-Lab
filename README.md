@@ -1,6 +1,7 @@
 # Data Science Daily Lab
 
 ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat)
+![PowerShell](https://img.shields.io/badge/powershell-5.1%2B-5391FE?style=flat)
 ![License](https://img.shields.io/badge/license-MIT-E60012?style=flat)
 ![Focus](https://img.shields.io/badge/focus-EDA%20%7C%20ETL%20%7C%20IT%20%7C%20SQL%20%7C%20ML%20%7C%20BI-181717?style=flat)
 
