@@ -25,6 +25,7 @@ Los proyectos rotan automáticamente entre seis áreas técnicas:
 | **01** | `2026-12-14` | [B2B SaaS Customer Churn & Revenue Retention EDA](./projects/2026-12-14-saas-customer-churn-eda/) | `EDA` | `Python` · `Pandas` | Facturación mensual presenta **36.64%** de churn (**2.97×** anual); superar **45%** de adopción reduce la fuga de **57.69%** a **22.65%**. |
 | **02** | `2026-12-15` | [E-Commerce Order & Payment Reconciliation ETL](./projects/2026-12-15-ecommerce-orders-etl-quality/) | `ETL` | `Python` · `Pandas` | De **780** filas crudas se depuraron **30** duplicados y **114** anomalías; aislar **14** *outliers* evitó **$210,121.56** de ingresos fantasma (`$184,392.23` netos). |
 | **03** | `2026-12-16` | [Hybrid Server Fleet Telemetry & ITSM SLA Diagnostics](./projects/2026-12-16-hybrid-server-telemetry-itsm-sla/) | `IT` | `PowerShell` · `Python` | Nodos `Outdated_Critical` sufren **78.52%** de *SLA breach* (**17.72×** vs. `Compliant`); `onprem-dc2` concentra **92.59 ms** de latencia y **52.13%** de incumplimiento. |
+| **04** | `2026-12-17` | [B2B Wholesale Supply Chain Inventory & Account RFM Analytics](./projects/2026-12-17-b2b-supply-chain-rfm-inventory-sql/) | `SQL` | `SQL` · `Python` | `Champions` + `Loyal` (`48.75%`) generan **80.75%** (`$1,710,158.00`) del ingreso neto; `WH-SUR` acumula **42.40%** (`$68,350.00`) del ingreso perdido y **34.31%** de *stockouts*. |
 
 ---
 

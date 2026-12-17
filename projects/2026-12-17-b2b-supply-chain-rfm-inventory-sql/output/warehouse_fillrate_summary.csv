@@ -1,0 +1,5 @@
+﻿"warehouse_id","warehouse_name","region","total_orders","fill_rate_pct","stockout_orders","stockout_rate_pct","otif_rate_pct","avg_lead_time_days","net_revenue","lost_revenue","lost_revenue_share_pct"
+"WH-SUR","Cancun South","South","102","87.18","35","34.31","26.47","6.13","331741","68350","42.4"
+"WH-CEN","CDMX Central","Central","174","95.05","19","10.92","83.33","3.88","640713","31479","19.53"
+"WH-OCC","Guadalajara West","West","142","95.38","16","11.27","88.73","3.52","587750","31258","19.39"
+"WH-NOR","Monterrey Hub","North","127","96.34","12","9.45","90.55","2.83","557497","30116","18.68"

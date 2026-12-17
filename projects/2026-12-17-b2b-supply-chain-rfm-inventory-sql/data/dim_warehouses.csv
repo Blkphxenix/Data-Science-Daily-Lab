@@ -1,0 +1,5 @@
+﻿"warehouse_id","warehouse_name","region","capacity_units"
+"WH-NOR","Monterrey Hub","North","18000"
+"WH-CEN","CDMX Central","Central","26000"
+"WH-OCC","Guadalajara West","West","15000"
+"WH-SUR","Cancun South","South","9500"
