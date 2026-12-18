@@ -1,0 +1,128 @@
+/* ============================================================================
+ * Day 06 (BI Track): Power BI DAX Measure Library
+ * Model: Healthcare Outpatient RCM Star Schema
+ * Relationships:
+ *   dim_date[date_key]           1 -> * fact_patient_encounters[date_key]
+ *   dim_facility[facility_id]    1 -> * fact_patient_encounters[facility_id]
+ *   dim_service_line[service_id] 1 -> * fact_patient_encounters[service_id]
+ *   dim_payer[payer_id]          1 -> * fact_patient_encounters[payer_id]
+ * ============================================================================ */
+
+-- 1. Base Additive Volume & Financial Measures
+Total Encounters :=
+COUNTROWS ( fact_patient_encounters )
+
+Total Gross Charges :=
+SUM ( fact_patient_encounters[gross_charge] )
+
+Total Contractual Adjustments :=
+SUM ( fact_patient_encounters[contractual_adjustment] )
+
+Net Expected Revenue :=
+SUM ( fact_patient_encounters[net_expected_revenue] )
+
+Total Collected Amount :=
+SUM ( fact_patient_encounters[collected_amount] )
+
+Total Direct Clinical Cost :=
+SUM ( fact_patient_encounters[direct_cost] )
+
+-- 2. Revenue Cycle Efficiency & Denial KPIs
+Net Collection Rate % :=
+DIVIDE (
+    [Total Collected Amount],
+    [Net Expected Revenue],
+    0
+)
+
+Denied Claims :=
+CALCULATE (
+    [Total Encounters],
+    fact_patient_encounters[claim_status] = "Denied"
+)
+
+Denial Rate % :=
+DIVIDE (
+    [Denied Claims],
+    [Total Encounters],
+    0
+)
+
+First-Pass Yield % :=
+DIVIDE (
+    CALCULATE (
+        [Total Encounters],
+        fact_patient_encounters[first_pass_clean] = 1
+    ),
+    [Total Encounters],
+    0
+)
+
+Avg Days in A/R :=
+AVERAGE ( fact_patient_encounters[days_in_ar] )
+
+Denial Leakage $ :=
+CALCULATE (
+    SUMX (
+        fact_patient_encounters,
+        fact_patient_encounters[net_expected_revenue] - fact_patient_encounters[collected_amount]
+    ),
+    fact_patient_encounters[claim_status] = "Denied"
+)
+
+Prior Auth Denial Leakage Share % :=
+DIVIDE (
+    CALCULATE (
+        [Denial Leakage $],
+        fact_patient_encounters[denial_reason] = "Missing_Prior_Auth"
+    ),
+    [Denial Leakage $],
+    0
+)
+
+-- 3. Margin & Allocated Fixed Overhead Measures
+Contribution Margin $ :=
+[Total Collected Amount] - [Total Direct Clinical Cost]
+
+Contribution Margin % :=
+DIVIDE (
+    [Contribution Margin $],
+    [Total Collected Amount],
+    0
+)
+
+Allocated Fixed Overhead $ :=
+SUMX (
+    VALUES ( dim_facility[facility_id] ),
+    RELATED ( dim_facility[monthly_fixed_overhead] )
+        * DISTINCTCOUNT ( dim_date[year_month] )
+)
+
+Operating Margin $ :=
+[Contribution Margin $] - [Allocated Fixed Overhead $]
+
+-- 4. Time Intelligence (Requires dim_date marked as Date Table on [full_date])
+Collected Amount PM :=
+CALCULATE (
+    [Total Collected Amount],
+    DATEADD ( dim_date[full_date], -1, MONTH )
+)
+
+Collected Amount MoM % :=
+VAR PrevMonth = [Collected Amount PM]
+RETURN
+IF (
+    NOT ISBLANK ( PrevMonth ) && PrevMonth > 0,
+    DIVIDE ( [Total Collected Amount] - PrevMonth, PrevMonth ),
+    BLANK ()
+)
+
+Collected Amount Rolling 3M Avg :=
+VAR CurrentMonthEnd = MAX ( dim_date[full_date] )
+VAR WindowMonths =
+    DATESINPERIOD ( dim_date[full_date], CurrentMonthEnd, -3, MONTH )
+RETURN
+AVERAGEX (
+    SUMMARIZE ( WindowMonths, dim_date[year_month] ),
+    CALCULATE ( [Total Collected Amount] )
+)

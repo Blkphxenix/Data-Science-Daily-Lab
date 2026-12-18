@@ -1,0 +1,7 @@
+﻿"payer_id","payer_name","payer_class","contract_rate","base_ar_days","denial_risk_factor"
+"PAY-01","BlueShield Commercial PPO","Commercial_PPO","0.74","24","0.06"
+"PAY-02","Aetna Enterprise PPO","Commercial_PPO","0.72","27","0.08"
+"PAY-03","CarePlus Medicare Adv","Medicare_Advantage","0.61","34","0.13"
+"PAY-04","StateHealth Medicaid","Medicaid_Managed","0.48","46","0.24"
+"PAY-05","MetroCare Medicaid","Medicaid_Managed","0.5","43","0.21"
+"PAY-06","Uninsured Self-Pay","Self_Pay","0.4","58","0.28"

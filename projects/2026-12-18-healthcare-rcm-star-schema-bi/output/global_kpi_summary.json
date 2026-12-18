@@ -1,0 +1,18 @@
+﻿{
+    "encounters":  760,
+    "gross_charges":  761930,
+    "contractual_adj":  268336.21,
+    "net_expected_revenue":  493593.79,
+    "collected_amount":  367760.24,
+    "direct_cost":  255945.43,
+    "contribution_margin":  111814.81,
+    "contribution_pct":  30.4,
+    "fixed_overhead":  63000,
+    "operating_margin":  48814.81,
+    "net_collection_rate":  74.51,
+    "denied_count":  170,
+    "denial_rate_pct":  22.37,
+    "first_pass_yield_pct":  65.39,
+    "avg_days_in_ar":  46.71,
+    "denial_leakage_usd":  101181.22
+}

@@ -1,0 +1,5 @@
+﻿"facility_id","facility_name","region","facility_type","exam_rooms","monthly_fixed_overhead"
+"FAC-01","North Metro Clinic","North","Multi_Specialty","18","2500"
+"FAC-02","Central Specialty Hub","Central","Specialty_Surgical","24","3500"
+"FAC-03","South Urgent & Imaging","South","Urgent_Diagnostic","14","2200"
+"FAC-04","West Outpatient Pavilion","West","Multi_Specialty","20","2300"
