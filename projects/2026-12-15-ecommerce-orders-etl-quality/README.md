@@ -23,6 +23,14 @@ Las integraciones multicanal de comercio electrónico (`Web`, `Mobile App`, `Mar
 
 ---
 
+## Visualizaciones Diagnósticas
+
+![Embudo ETL Bronze a Silver y Causas de Cuarentena](./plots/01_etl_funnel_and_quarantine_reasons.png)
+
+![Ingreso Neto Conciliado por País y Canal](./plots/02_silver_revenue_by_country_channel.png)
+
+---
+
 ## Recomendaciones Operativas
 
 1. **Bloqueo en origen de errores de punto decimal y descuentos inválidos:** Implementar validación estricta en el *checkout* y *webhooks* para rechazar órdenes con `gross_amount_usd <= 0`, `discount_usd > gross_amount_usd` o saltos de escala superiores al umbral `3× IQR` (`$1,032.61`), evitando inflar los reportes preliminares en más del **121%**.

@@ -1,146 +1,414 @@
-﻿{
-    "warehouse_summary":  [
-                              {
-                                  "warehouse_id":  "WH-SUR",
-                                  "warehouse_name":  "Cancun South",
-                                  "region":  "South",
-                                  "total_orders":  "102",
-                                  "fill_rate_pct":  "87.18",
-                                  "stockout_orders":  "35",
-                                  "stockout_rate_pct":  "34.31",
-                                  "otif_rate_pct":  "26.47",
-                                  "avg_lead_time_days":  "6.13",
-                                  "net_revenue":  "331741",
-                                  "lost_revenue":  "68350",
-                                  "lost_revenue_share_pct":  "42.4"
-                              },
-                              {
-                                  "warehouse_id":  "WH-CEN",
-                                  "warehouse_name":  "CDMX Central",
-                                  "region":  "Central",
-                                  "total_orders":  "174",
-                                  "fill_rate_pct":  "95.05",
-                                  "stockout_orders":  "19",
-                                  "stockout_rate_pct":  "10.92",
-                                  "otif_rate_pct":  "83.33",
-                                  "avg_lead_time_days":  "3.88",
-                                  "net_revenue":  "640713",
-                                  "lost_revenue":  "31479",
-                                  "lost_revenue_share_pct":  "19.53"
-                              },
-                              {
-                                  "warehouse_id":  "WH-OCC",
-                                  "warehouse_name":  "Guadalajara West",
-                                  "region":  "West",
-                                  "total_orders":  "142",
-                                  "fill_rate_pct":  "95.38",
-                                  "stockout_orders":  "16",
-                                  "stockout_rate_pct":  "11.27",
-                                  "otif_rate_pct":  "88.73",
-                                  "avg_lead_time_days":  "3.52",
-                                  "net_revenue":  "587750",
-                                  "lost_revenue":  "31258",
-                                  "lost_revenue_share_pct":  "19.39"
-                              },
-                              {
-                                  "warehouse_id":  "WH-NOR",
-                                  "warehouse_name":  "Monterrey Hub",
-                                  "region":  "North",
-                                  "total_orders":  "127",
-                                  "fill_rate_pct":  "96.34",
-                                  "stockout_orders":  "12",
-                                  "stockout_rate_pct":  "9.45",
-                                  "otif_rate_pct":  "90.55",
-                                  "avg_lead_time_days":  "2.83",
-                                  "net_revenue":  "557497",
-                                  "lost_revenue":  "30116",
-                                  "lost_revenue_share_pct":  "18.68"
-                              }
-                          ],
-    "global_kpis":  {
-                        "total_accounts":  80,
-                        "fill_rate_pct":  94.05,
-                        "units_shipped":  17312,
-                        "units_ordered":  18407,
-                        "total_orders":  545,
-                        "gross_revenue":  2278904,
-                        "stockout_rate_pct":  15.05,
-                        "backorder_units":  1095,
-                        "otif_rate_pct":  75.78,
-                        "stockout_orders":  82,
-                        "lost_revenue":  161203,
-                        "net_revenue":  2117701
-                    },
-    "top_5_lost_revenue_skus":  [
-                                    {
-                                        "sku_id":  "SKU-403",
-                                        "sku_name":  "Industrial RFID Gateway Reader",
-                                        "category":  "Automation_Sensors",
-                                        "total_orders":  "41",
-                                        "stockout_orders":  "13",
-                                        "stockout_rate_pct":  "31.71",
-                                        "backorder_units":  "120",
-                                        "net_revenue":  "296280",
-                                        "lost_revenue":  "43200",
-                                        "cumulative_rev_pct":  "13.99",
-                                        "abc_class":  "A",
-                                        "lost_revenue_rank":  "1"
-                                    },
-                                    {
-                                        "sku_id":  "SKU-404",
-                                        "sku_name":  "LoRaWAN Temp Humidity Node",
-                                        "category":  "Automation_Sensors",
-                                        "total_orders":  "45",
-                                        "stockout_orders":  "9",
-                                        "stockout_rate_pct":  "20",
-                                        "backorder_units":  "191",
-                                        "net_revenue":  "206787",
-                                        "lost_revenue":  "24639",
-                                        "cumulative_rev_pct":  "35.54",
-                                        "abc_class":  "A",
-                                        "lost_revenue_rank":  "2"
-                                    },
-                                    {
-                                        "sku_id":  "SKU-405",
-                                        "sku_name":  "Optical Conveyor Photoeye",
-                                        "category":  "Automation_Sensors",
-                                        "total_orders":  "49",
-                                        "stockout_orders":  "10",
-                                        "stockout_rate_pct":  "20.41",
-                                        "backorder_units":  "171",
-                                        "net_revenue":  "171856",
-                                        "lost_revenue":  "15732",
-                                        "cumulative_rev_pct":  "43.66",
-                                        "abc_class":  "A",
-                                        "lost_revenue_rank":  "3"
-                                    },
-                                    {
-                                        "sku_id":  "SKU-105",
-                                        "sku_name":  "Pneumatic Coupling Manifold",
-                                        "category":  "Industrial_Hardware",
-                                        "total_orders":  "30",
-                                        "stockout_orders":  "6",
-                                        "stockout_rate_pct":  "20",
-                                        "backorder_units":  "99",
-                                        "net_revenue":  "133224",
-                                        "lost_revenue":  "15444",
-                                        "cumulative_rev_pct":  "57.56",
-                                        "abc_class":  "A",
-                                        "lost_revenue_rank":  "4"
-                                    },
-                                    {
-                                        "sku_id":  "SKU-401",
-                                        "sku_name":  "PLC Vibration Telemetry Sensor",
-                                        "category":  "Automation_Sensors",
-                                        "total_orders":  "41",
-                                        "stockout_orders":  "5",
-                                        "stockout_rate_pct":  "12.2",
-                                        "backorder_units":  "48",
-                                        "net_revenue":  "249660",
-                                        "lost_revenue":  "13680",
-                                        "cumulative_rev_pct":  "25.78",
-                                        "abc_class":  "A",
-                                        "lost_revenue_rank":  "5"
-                                    }
-                                ]
+{
+  "global_kpis": {
+    "total_orders": 545,
+    "total_accounts": 80,
+    "gross_revenue": 2278904.0,
+    "net_revenue": 2117701.0,
+    "lost_revenue": 161203.0,
+    "gross_margin_pct": 40.59,
+    "units_ordered": 18407,
+    "units_shipped": 17312,
+    "backorder_units": 1095,
+    "fill_rate_pct": 94.05,
+    "stockout_orders": 82,
+    "stockout_rate_pct": 15.05,
+    "otif_rate_pct": 75.78
+  },
+  "rfm_segments": [
+    {
+      "rfm_segment": "Champions",
+      "accounts_count": 17,
+      "accounts_pct": 21.25,
+      "total_net_revenue": 984580.0,
+      "net_revenue_share_pct": 46.49,
+      "avg_recency_days": 6.1,
+      "avg_frequency": 13.0,
+      "avg_monetary_rev": 57916.47,
+      "total_lost_revenue": 59110.0,
+      "segment_stockout_rate_pct": 9.5,
+      "wh_sur_order_share_pct": 11.31
+    },
+    {
+      "rfm_segment": "Loyal_Accounts",
+      "accounts_count": 22,
+      "accounts_pct": 27.5,
+      "total_net_revenue": 725578.0,
+      "net_revenue_share_pct": 34.26,
+      "avg_recency_days": 19.2,
+      "avg_frequency": 7.95,
+      "avg_monetary_rev": 32980.82,
+      "total_lost_revenue": 49000.0,
+      "segment_stockout_rate_pct": 15.43,
+      "wh_sur_order_share_pct": 20.0
+    },
+    {
+      "rfm_segment": "At_Risk",
+      "accounts_count": 12,
+      "accounts_pct": 15.0,
+      "total_net_revenue": 244263.0,
+      "net_revenue_share_pct": 11.53,
+      "avg_recency_days": 61.8,
+      "avg_frequency": 5.75,
+      "avg_monetary_rev": 20355.25,
+      "total_lost_revenue": 20051.0,
+      "segment_stockout_rate_pct": 17.39,
+      "wh_sur_order_share_pct": 26.09
+    },
+    {
+      "rfm_segment": "Hibernating",
+      "accounts_count": 29,
+      "accounts_pct": 36.25,
+      "total_net_revenue": 163280.0,
+      "net_revenue_share_pct": 7.71,
+      "avg_recency_days": 105.9,
+      "avg_frequency": 2.76,
+      "avg_monetary_rev": 5630.34,
+      "total_lost_revenue": 33042.0,
+      "segment_stockout_rate_pct": 27.5,
+      "wh_sur_order_share_pct": 30.0
+    }
+  ],
+  "cohort_retention": [
+    {
+      "cohort_month": "2026-06",
+      "cohort_accounts": 37,
+      "month_offset": 0,
+      "active_accounts": 37,
+      "retention_pct": 100.0
+    },
+    {
+      "cohort_month": "2026-06",
+      "cohort_accounts": 37,
+      "month_offset": 1,
+      "active_accounts": 29,
+      "retention_pct": 78.38
+    },
+    {
+      "cohort_month": "2026-06",
+      "cohort_accounts": 37,
+      "month_offset": 2,
+      "active_accounts": 26,
+      "retention_pct": 70.27
+    },
+    {
+      "cohort_month": "2026-06",
+      "cohort_accounts": 37,
+      "month_offset": 3,
+      "active_accounts": 29,
+      "retention_pct": 78.38
+    },
+    {
+      "cohort_month": "2026-06",
+      "cohort_accounts": 37,
+      "month_offset": 4,
+      "active_accounts": 23,
+      "retention_pct": 62.16
+    },
+    {
+      "cohort_month": "2026-06",
+      "cohort_accounts": 37,
+      "month_offset": 5,
+      "active_accounts": 20,
+      "retention_pct": 54.05
+    },
+    {
+      "cohort_month": "2026-07",
+      "cohort_accounts": 27,
+      "month_offset": 0,
+      "active_accounts": 27,
+      "retention_pct": 100.0
+    },
+    {
+      "cohort_month": "2026-07",
+      "cohort_accounts": 27,
+      "month_offset": 1,
+      "active_accounts": 19,
+      "retention_pct": 70.37
+    },
+    {
+      "cohort_month": "2026-07",
+      "cohort_accounts": 27,
+      "month_offset": 2,
+      "active_accounts": 18,
+      "retention_pct": 66.67
+    },
+    {
+      "cohort_month": "2026-07",
+      "cohort_accounts": 27,
+      "month_offset": 3,
+      "active_accounts": 12,
+      "retention_pct": 44.44
+    },
+    {
+      "cohort_month": "2026-07",
+      "cohort_accounts": 27,
+      "month_offset": 4,
+      "active_accounts": 9,
+      "retention_pct": 33.33
+    },
+    {
+      "cohort_month": "2026-08",
+      "cohort_accounts": 16,
+      "month_offset": 0,
+      "active_accounts": 16,
+      "retention_pct": 100.0
+    },
+    {
+      "cohort_month": "2026-08",
+      "cohort_accounts": 16,
+      "month_offset": 1,
+      "active_accounts": 12,
+      "retention_pct": 75.0
+    },
+    {
+      "cohort_month": "2026-08",
+      "cohort_accounts": 16,
+      "month_offset": 2,
+      "active_accounts": 11,
+      "retention_pct": 68.75
+    },
+    {
+      "cohort_month": "2026-08",
+      "cohort_accounts": 16,
+      "month_offset": 3,
+      "active_accounts": 9,
+      "retention_pct": 56.25
+    }
+  ],
+  "monthly_trend": [
+    {
+      "order_month": "2026-06",
+      "total_orders": 72,
+      "active_accounts": 37,
+      "net_revenue": 234005.0,
+      "prev_month_revenue": null,
+      "mom_growth_pct": null,
+      "rolling_3m_avg_revenue": 234005.0,
+      "fill_rate_pct": 90.38,
+      "lost_revenue": 28790.0
+    },
+    {
+      "order_month": "2026-07",
+      "total_orders": 110,
+      "active_accounts": 56,
+      "net_revenue": 360728.0,
+      "prev_month_revenue": 234005.0,
+      "mom_growth_pct": 54.15,
+      "rolling_3m_avg_revenue": 297366.5,
+      "fill_rate_pct": 96.42,
+      "lost_revenue": 16837.0
+    },
+    {
+      "order_month": "2026-08",
+      "total_orders": 107,
+      "active_accounts": 61,
+      "net_revenue": 402787.0,
+      "prev_month_revenue": 360728.0,
+      "mom_growth_pct": 11.66,
+      "rolling_3m_avg_revenue": 332506.67,
+      "fill_rate_pct": 93.33,
+      "lost_revenue": 37929.0
+    },
+    {
+      "order_month": "2026-09",
+      "total_orders": 102,
+      "active_accounts": 59,
+      "net_revenue": 416519.0,
+      "prev_month_revenue": 402787.0,
+      "mom_growth_pct": 3.41,
+      "rolling_3m_avg_revenue": 393344.67,
+      "fill_rate_pct": 95.53,
+      "lost_revenue": 25035.0
+    },
+    {
+      "order_month": "2026-10",
+      "total_orders": 79,
+      "active_accounts": 46,
+      "net_revenue": 365320.0,
+      "prev_month_revenue": 416519.0,
+      "mom_growth_pct": -12.29,
+      "rolling_3m_avg_revenue": 394875.33,
+      "fill_rate_pct": 93.53,
+      "lost_revenue": 23162.0
+    },
+    {
+      "order_month": "2026-11",
+      "total_orders": 75,
+      "active_accounts": 38,
+      "net_revenue": 338342.0,
+      "prev_month_revenue": 365320.0,
+      "mom_growth_pct": -7.38,
+      "rolling_3m_avg_revenue": 373393.67,
+      "fill_rate_pct": 93.15,
+      "lost_revenue": 29450.0
+    }
+  ],
+  "warehouse_summary": [
+    {
+      "warehouse_id": "WH-SUR",
+      "warehouse_name": "Cancun South",
+      "region": "South",
+      "total_orders": 102,
+      "fill_rate_pct": 87.18,
+      "stockout_orders": 35,
+      "stockout_rate_pct": 34.31,
+      "otif_rate_pct": 26.47,
+      "avg_lead_time_days": 6.13,
+      "net_revenue": 331741.0,
+      "lost_revenue": 68350.0,
+      "lost_revenue_share_pct": 42.4
+    },
+    {
+      "warehouse_id": "WH-CEN",
+      "warehouse_name": "CDMX Central",
+      "region": "Central",
+      "total_orders": 174,
+      "fill_rate_pct": 95.05,
+      "stockout_orders": 19,
+      "stockout_rate_pct": 10.92,
+      "otif_rate_pct": 83.33,
+      "avg_lead_time_days": 3.88,
+      "net_revenue": 640713.0,
+      "lost_revenue": 31479.0,
+      "lost_revenue_share_pct": 19.53
+    },
+    {
+      "warehouse_id": "WH-OCC",
+      "warehouse_name": "Guadalajara West",
+      "region": "West",
+      "total_orders": 142,
+      "fill_rate_pct": 95.38,
+      "stockout_orders": 16,
+      "stockout_rate_pct": 11.27,
+      "otif_rate_pct": 88.73,
+      "avg_lead_time_days": 3.52,
+      "net_revenue": 587750.0,
+      "lost_revenue": 31258.0,
+      "lost_revenue_share_pct": 19.39
+    },
+    {
+      "warehouse_id": "WH-NOR",
+      "warehouse_name": "Monterrey Hub",
+      "region": "North",
+      "total_orders": 127,
+      "fill_rate_pct": 96.34,
+      "stockout_orders": 12,
+      "stockout_rate_pct": 9.45,
+      "otif_rate_pct": 90.55,
+      "avg_lead_time_days": 2.83,
+      "net_revenue": 557497.0,
+      "lost_revenue": 30116.0,
+      "lost_revenue_share_pct": 18.68
+    }
+  ],
+  "category_summary": [
+    {
+      "category": "Automation_Sensors",
+      "total_orders": 211,
+      "stockout_orders": 41,
+      "stockout_rate_pct": 19.43,
+      "net_revenue": 1085683.0,
+      "lost_revenue": 103101.0,
+      "lost_revenue_share_pct": 63.96
+    },
+    {
+      "category": "Industrial_Hardware",
+      "total_orders": 125,
+      "stockout_orders": 14,
+      "stockout_rate_pct": 11.2,
+      "net_revenue": 482190.0,
+      "lost_revenue": 31221.0,
+      "lost_revenue_share_pct": 19.37
+    },
+    {
+      "category": "Cold_Chain_Packaging",
+      "total_orders": 115,
+      "stockout_orders": 16,
+      "stockout_rate_pct": 13.91,
+      "net_revenue": 299046.0,
+      "lost_revenue": 15502.0,
+      "lost_revenue_share_pct": 9.62
+    },
+    {
+      "category": "Safety_PPE",
+      "total_orders": 94,
+      "stockout_orders": 11,
+      "stockout_rate_pct": 11.7,
+      "net_revenue": 250782.0,
+      "lost_revenue": 11379.0,
+      "lost_revenue_share_pct": 7.06
+    }
+  ],
+  "top_5_lost_revenue_skus": [
+    {
+      "sku_id": "SKU-403",
+      "sku_name": "Industrial RFID Gateway Reader",
+      "category": "Automation_Sensors",
+      "total_orders": 41,
+      "stockout_orders": 13,
+      "stockout_rate_pct": 31.71,
+      "backorder_units": 120,
+      "net_revenue": 296280.0,
+      "lost_revenue": 43200.0,
+      "cumulative_rev_pct": 13.99,
+      "abc_class": "A",
+      "lost_revenue_rank": 1
+    },
+    {
+      "sku_id": "SKU-404",
+      "sku_name": "LoRaWAN Temp Humidity Node",
+      "category": "Automation_Sensors",
+      "total_orders": 45,
+      "stockout_orders": 9,
+      "stockout_rate_pct": 20.0,
+      "backorder_units": 191,
+      "net_revenue": 206787.0,
+      "lost_revenue": 24639.0,
+      "cumulative_rev_pct": 35.54,
+      "abc_class": "A",
+      "lost_revenue_rank": 2
+    },
+    {
+      "sku_id": "SKU-405",
+      "sku_name": "Optical Conveyor Photoeye",
+      "category": "Automation_Sensors",
+      "total_orders": 49,
+      "stockout_orders": 10,
+      "stockout_rate_pct": 20.41,
+      "backorder_units": 171,
+      "net_revenue": 171856.0,
+      "lost_revenue": 15732.0,
+      "cumulative_rev_pct": 43.66,
+      "abc_class": "A",
+      "lost_revenue_rank": 3
+    },
+    {
+      "sku_id": "SKU-105",
+      "sku_name": "Pneumatic Coupling Manifold",
+      "category": "Industrial_Hardware",
+      "total_orders": 30,
+      "stockout_orders": 6,
+      "stockout_rate_pct": 20.0,
+      "backorder_units": 99,
+      "net_revenue": 133224.0,
+      "lost_revenue": 15444.0,
+      "cumulative_rev_pct": 57.56,
+      "abc_class": "A",
+      "lost_revenue_rank": 4
+    },
+    {
+      "sku_id": "SKU-401",
+      "sku_name": "PLC Vibration Telemetry Sensor",
+      "category": "Automation_Sensors",
+      "total_orders": 41,
+      "stockout_orders": 5,
+      "stockout_rate_pct": 12.2,
+      "backorder_units": 48,
+      "net_revenue": 249660.0,
+      "lost_revenue": 13680.0,
+      "cumulative_rev_pct": 25.78,
+      "abc_class": "A",
+      "lost_revenue_rank": 5
+    }
+  ]
 }

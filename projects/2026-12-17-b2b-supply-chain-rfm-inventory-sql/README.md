@@ -76,6 +76,14 @@ En la clasificación ABC acumulada sobre los `20` SKUs, **`10` SKUs Clase A** ap
 
 ---
 
+## Visualizaciones Diagnósticas
+
+![Segmentos RFM e Ingreso Perdido por Almacén](./plots/01_rfm_segments_and_warehouse_loss.png)
+
+![Pareto de Pérdida por SKU y Tendencia Mensual](./plots/02_sku_stockout_pareto_and_monthly_trend.png)
+
+---
+
 ## Recomendaciones Operativas
 
 1. **Rebalanceo de inventario de seguridad hacia `WH-SUR` para `Automation_Sensors`:** Aumentar el stock de seguridad en `Cancun South` específicamente para `SKU-403`, `SKU-404` y `SKU-405` (y habilitar *cross-docking* desde `WH-CEN` cuando la cobertura baje de 7 días). Resolver estos 3 SKUs cubre el **`51.84%`** (`$83,571.00`) de la pérdida total por desabasto.

@@ -76,6 +76,14 @@ Sobre **$761,930.00** en cargos brutos, los ajustes contractuales descontaron **
 
 ---
 
+## Visualizaciones Diagnósticas
+
+![Recaudación Neta y Margen Operativo por Clínica](./plots/01_facility_ncr_and_operating_margin.png)
+
+![Desempeño por Aseguradora y Fuga por Motivo de Rechazo](./plots/02_payer_ncr_and_denial_leakage.png)
+
+---
+
 ## Recomendaciones Operativas
 
 1. **Compuerta automática de *Prior Authorization* en `FAC-03` y `Diagnostics_Imaging`:** Bloquear la programación de `Contrast MRI Scan` (`SVC-301`) y `Multi-Slice CT Angiography` (`SVC-302`) sin número de autorización vigente y verificación de elegibilidad en tiempo real. Atacar `Missing_Prior_Auth` (`$49,868.91`) y `Eligibility_Expired` (`$17,139.93`) cubre el **`66.23%`** (`$67,008.84`) de toda la fuga por rechazos y permitiría revertir el déficit operativo de `FAC-03` (`-$12,754.39`).

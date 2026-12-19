@@ -22,6 +22,14 @@ En modelos de suscripción B2B, analizar únicamente la cancelación de cuentas 
 
 ---
 
+## Visualizaciones Diagnósticas
+
+![Churn por Contrato y Antigüedad](./plots/01_contract_and_tenure_churn.png)
+
+![Umbral de Adopción Funcional y Exposición de MRR](./plots/02_adoption_threshold_and_mrr.png)
+
+---
+
 ## Recomendaciones Operativas
 
 1. **Alerta temprana de activación (`< 45%` adopción en primeros 90 días):** Priorizar acompañamiento técnico cuando una cuenta permanezca bajo `45%` de adopción funcional o acumule `>= 5` tickets de soporte en el primer trimestre.

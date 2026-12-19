@@ -47,6 +47,14 @@ Los nodos en estado `Outdated_Critical` presentan una tasa de incumplimiento de 
 
 ---
 
+## Visualizaciones Diagnósticas
+
+![Cumplimiento de Parches y Breach de SLA por Severidad](./plots/01_patch_compliance_and_severity_sla.png)
+
+![Latencia de Red y Breach de SLA por Sitio](./plots/02_site_latency_and_sla_breach.png)
+
+---
+
 ## Recomendaciones Operativas
 
 1. **Ventanas automáticas de remediación de parches y reinicio controlado:** Eliminar el rezago `Outdated_Critical` y `Pending_Reboot` mediante despliegue escalonado (*rolling reboots* fuera de horario pico). Llevar los nodos rezagados al estado `Compliant` ataca directamente el origen del **91.26%** (`167/183`) de los incumplimientos de SLA.

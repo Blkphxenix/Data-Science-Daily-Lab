@@ -1,0 +1,4 @@
+model,roc_auc,pr_auc,brier_score,precision_at_0_50,recall_at_0_50,f1_at_0_50
+LogisticRegression,0.8607,0.7729,0.1092,0.6667,0.6316,0.6486
+RandomForestClassifier,0.8277,0.6465,0.1327,0.6176,0.5526,0.5833
+GradientBoostingClassifier,0.8149,0.6163,0.1379,0.5833,0.5526,0.5676

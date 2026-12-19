@@ -57,6 +57,14 @@ En el split determinístico **80/20** (`Train n = 640`, `29.53%` defaults; `Test
 
 ---
 
+## Visualizaciones Diagnósticas
+
+![Curvas ROC y Optimización Económica de Umbral](./plots/01_roc_curves_and_threshold_profit.png)
+
+![Impulsores Estandarizados de Riesgo y Exposición por Tramo de Score](./plots/02_feature_drivers_and_score_tiers.png)
+
+---
+
 ## Recomendaciones Operativas
 
 1. **Despliegue con umbral económico dinámico (`t = 0.25` / banda de revisión manual `0.25–0.35`):** Sustituir el corte por defecto de `0.50` y la regla heredada por un flujo de dos niveles: aprobación automática con `PD < 0.25`, verificación documental de ingresos/DTI en la franja `0.25 <= PD < 0.35` y rechazo automático sobre `PD >= 0.35`.

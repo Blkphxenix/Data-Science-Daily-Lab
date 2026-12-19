@@ -23,6 +23,14 @@ En plataformas EdTech basadas en cohortes, medir únicamente la tasa global de f
 
 ---
 
+## Visualizaciones Diagnósticas
+
+![Activación Temprana en 14 Días y Evolución Trimestral](./plots/01_onboarding_activation_and_cohorts.png)
+
+![Horas de Estudio por Modalidad y Reembolsos por Ruta](./plots/02_study_hours_and_track_refunds.png)
+
+---
+
 ## Recomendaciones Operativas
 
 1. **Intervención automática en la ventana de 14 días (`< 4` sesiones):** Configurar alertas de seguimiento para cuentas que no alcancen **4 sesiones** en sus primeras dos semanas, ya que este segmento (`35.00%` de la base) explica el **`73.08%`** (`$36,754.00`) de los reembolsos y apenas completa al `13.10%`.

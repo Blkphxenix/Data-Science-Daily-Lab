@@ -1,0 +1,131 @@
+{
+  "total_events": 650,
+  "unique_hosts": 16,
+  "sla_compliance_pct": 71.85,
+  "sla_breached_count": 183,
+  "overall_mean_mttr_min": 377.12,
+  "overall_median_mttr_min": 241.05,
+  "total_downtime_hrs": 219.1,
+  "patch_compliance": {
+    "Compliant": {
+      "incidents": 361,
+      "sla_breaches": 16,
+      "sla_breach_pct": 4.43,
+      "mean_mttr_min": 299.75,
+      "p95_mttr_min": 937.5,
+      "total_downtime_min": 5122.8,
+      "total_downtime_hrs": 85.38
+    },
+    "Pending_Reboot": {
+      "incidents": 140,
+      "sla_breaches": 50,
+      "sla_breach_pct": 35.71,
+      "mean_mttr_min": 441.01,
+      "p95_mttr_min": 1330.01,
+      "total_downtime_min": 3251.2,
+      "total_downtime_hrs": 54.19
+    },
+    "Outdated_Critical": {
+      "incidents": 149,
+      "sla_breaches": 117,
+      "sla_breach_pct": 78.52,
+      "mean_mttr_min": 504.53,
+      "p95_mttr_min": 1850.66,
+      "total_downtime_min": 4772.1,
+      "total_downtime_hrs": 79.54
+    }
+  },
+  "severity_breakdown": {
+    "P1_Critical": {
+      "incidents": 75,
+      "sla_breaches": 34,
+      "sla_breach_pct": 45.33,
+      "mean_mttr_min": 27.62,
+      "p95_mttr_min": 50.3,
+      "total_downtime_min": 1460.3,
+      "total_downtime_hrs": 24.34
+    },
+    "P2_High": {
+      "incidents": 175,
+      "sla_breaches": 64,
+      "sla_breach_pct": 36.57,
+      "mean_mttr_min": 106.83,
+      "p95_mttr_min": 185.69,
+      "total_downtime_min": 5943.5,
+      "total_downtime_hrs": 99.06
+    },
+    "P3_Medium": {
+      "incidents": 264,
+      "sla_breaches": 58,
+      "sla_breach_pct": 21.97,
+      "mean_mttr_min": 355.09,
+      "p95_mttr_min": 663.5,
+      "total_downtime_min": 5742.3,
+      "total_downtime_hrs": 95.7
+    },
+    "P4_Low": {
+      "incidents": 136,
+      "sla_breaches": 27,
+      "sla_breach_pct": 19.85,
+      "mean_mttr_min": 960.41,
+      "p95_mttr_min": 1868.77,
+      "total_downtime_min": 0.0,
+      "total_downtime_hrs": 0.0
+    }
+  },
+  "site_network_health": {
+    "eu-west-1": {
+      "incidents": 126,
+      "sla_breaches": 20,
+      "sla_breach_pct": 15.87,
+      "mean_mttr_min": 365.23,
+      "p95_mttr_min": 1174.35,
+      "total_downtime_min": 2024.5,
+      "total_downtime_hrs": 33.74,
+      "mean_latency_ms": 54.06,
+      "p95_latency_ms": 102.32,
+      "mean_pkt_loss_pct": 0.84
+    },
+    "onprem-dc1": {
+      "incidents": 164,
+      "sla_breaches": 31,
+      "sla_breach_pct": 18.9,
+      "mean_mttr_min": 308.02,
+      "p95_mttr_min": 1004.4,
+      "total_downtime_min": 2927.8,
+      "total_downtime_hrs": 48.8,
+      "mean_latency_ms": 28.53,
+      "p95_latency_ms": 74.44,
+      "mean_pkt_loss_pct": 0.47
+    },
+    "onprem-dc2": {
+      "incidents": 188,
+      "sla_breaches": 98,
+      "sla_breach_pct": 52.13,
+      "mean_mttr_min": 505.57,
+      "p95_mttr_min": 1575.39,
+      "total_downtime_min": 4716.7,
+      "total_downtime_hrs": 78.61,
+      "mean_latency_ms": 92.59,
+      "p95_latency_ms": 141.42,
+      "mean_pkt_loss_pct": 2.08
+    },
+    "us-east-1": {
+      "incidents": 172,
+      "sla_breaches": 34,
+      "sla_breach_pct": 19.77,
+      "mean_mttr_min": 311.3,
+      "p95_mttr_min": 1093.16,
+      "total_downtime_min": 3477.1,
+      "total_downtime_hrs": 57.95,
+      "mean_latency_ms": 27.11,
+      "p95_latency_ms": 80.22,
+      "mean_pkt_loss_pct": 0.37
+    }
+  },
+  "auth_anomaly_summary": {
+    "flagged_incidents": 108,
+    "edge_or_ad_share_pct": 100.0,
+    "total_failed_attempts": 5904
+  }
+}

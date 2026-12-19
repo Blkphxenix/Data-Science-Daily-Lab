@@ -1,21 +1,21 @@
-﻿"sku_id","sku_name","category","total_orders","stockout_orders","stockout_rate_pct","backorder_units","net_revenue","lost_revenue","cumulative_rev_pct","abc_class","lost_revenue_rank"
-"SKU-403","Industrial RFID Gateway Reader","Automation_Sensors","41","13","31.71","120","296280","43200","13.99","A","1"
-"SKU-404","LoRaWAN Temp Humidity Node","Automation_Sensors","45","9","20","191","206787","24639","35.54","A","2"
-"SKU-405","Optical Conveyor Photoeye","Automation_Sensors","49","10","20.41","171","171856","15732","43.66","A","3"
-"SKU-105","Pneumatic Coupling Manifold","Industrial_Hardware","30","6","20","99","133224","15444","57.56","A","4"
-"SKU-401","PLC Vibration Telemetry Sensor","Automation_Sensors","41","5","12.2","48","249660","13680","25.78","A","5"
-"SKU-304","Arc-Flash Rated Coverall","Safety_PPE","23","4","17.39","38","118365","7410","68.74","A","6"
-"SKU-402","Ultrasonic Tank Level Probe","Automation_Sensors","35","4","11.43","26","161100","5850","51.27","A","7"
-"SKU-203","Cryo Data Logger USB","Cold_Chain_Packaging","18","4","22.22","54","55638","5346","89.18","B","8"
-"SKU-101","Industrial Torque Wrench Set","Industrial_Hardware","28","2","7.14","39","118530","5265","63.16","A","9"
-"SKU-201","Insulated Thermal Pallet Liner","Cold_Chain_Packaging","23","5","21.74","64","70602","5248","80.68","B","10"
-"SKU-104","Heavy Duty Bearing Pack","Industrial_Hardware","21","2","9.52","46","63504","4968","83.68","B","11"
-"SKU-102","Hydraulic Valve Assembly","Industrial_Hardware","25","3","12","21","106020","4788","73.75","A","12"
-"SKU-303","Chemical Splash Goggles 10pk","Safety_PPE","15","3","20","31","31278","2418","100","C","13"
-"SKU-205","Moisture Barrier Carton Seal","Cold_Chain_Packaging","33","3","9.09","53","52402","2014","91.66","B","14"
-"SKU-202","Phase Change Gel Pack 24ct","Cold_Chain_Packaging","21","2","9.52","30","44268","1530","93.75","B","15"
-"SKU-204","Vacuum Insulated Shipping Box","Cold_Chain_Packaging","20","2","10","11","76136","1364","77.35","A","16"
-"SKU-305","High-Vis Thermal Safety Vest","Safety_PPE","24","3","12.5","33","32235","1155","98.52","C","17"
-"SKU-103","Stainless Fastener Kit 500pc","Industrial_Hardware","21","1","4.76","14","60912","756","86.55","B","18"
-"SKU-302","Cut-Resistant Kevlar Gloves 12pk","Safety_PPE","17","1","5.88","6","35112","396","95.41","C","19"
-"SKU-301","N95 Particulate Respirator Box","Safety_PPE","15","0","0","0","33792","0","97","C","20"
+sku_id,sku_name,category,total_orders,stockout_orders,stockout_rate_pct,backorder_units,net_revenue,lost_revenue,cumulative_rev_pct,abc_class,lost_revenue_rank
+SKU-403,Industrial RFID Gateway Reader,Automation_Sensors,41,13,31.71,120,296280.0,43200.0,13.99,A,1
+SKU-404,LoRaWAN Temp Humidity Node,Automation_Sensors,45,9,20.0,191,206787.0,24639.0,35.54,A,2
+SKU-405,Optical Conveyor Photoeye,Automation_Sensors,49,10,20.41,171,171856.0,15732.0,43.66,A,3
+SKU-105,Pneumatic Coupling Manifold,Industrial_Hardware,30,6,20.0,99,133224.0,15444.0,57.56,A,4
+SKU-401,PLC Vibration Telemetry Sensor,Automation_Sensors,41,5,12.2,48,249660.0,13680.0,25.78,A,5
+SKU-304,Arc-Flash Rated Coverall,Safety_PPE,23,4,17.39,38,118365.0,7410.0,68.74,A,6
+SKU-402,Ultrasonic Tank Level Probe,Automation_Sensors,35,4,11.43,26,161100.0,5850.0,51.27,A,7
+SKU-203,Cryo Data Logger USB,Cold_Chain_Packaging,18,4,22.22,54,55638.0,5346.0,89.18,B,8
+SKU-101,Industrial Torque Wrench Set,Industrial_Hardware,28,2,7.14,39,118530.0,5265.0,63.16,A,9
+SKU-201,Insulated Thermal Pallet Liner,Cold_Chain_Packaging,23,5,21.74,64,70602.0,5248.0,80.68,B,10
+SKU-104,Heavy Duty Bearing Pack,Industrial_Hardware,21,2,9.52,46,63504.0,4968.0,83.68,B,11
+SKU-102,Hydraulic Valve Assembly,Industrial_Hardware,25,3,12.0,21,106020.0,4788.0,73.75,A,12
+SKU-303,Chemical Splash Goggles 10pk,Safety_PPE,15,3,20.0,31,31278.0,2418.0,100.0,C,13
+SKU-205,Moisture Barrier Carton Seal,Cold_Chain_Packaging,33,3,9.09,53,52402.0,2014.0,91.66,B,14
+SKU-202,Phase Change Gel Pack 24ct,Cold_Chain_Packaging,21,2,9.52,30,44268.0,1530.0,93.75,B,15
+SKU-204,Vacuum Insulated Shipping Box,Cold_Chain_Packaging,20,2,10.0,11,76136.0,1364.0,77.35,A,16
+SKU-305,High-Vis Thermal Safety Vest,Safety_PPE,24,3,12.5,33,32235.0,1155.0,98.52,C,17
+SKU-103,Stainless Fastener Kit 500pc,Industrial_Hardware,21,1,4.76,14,60912.0,756.0,86.55,B,18
+SKU-302,Cut-Resistant Kevlar Gloves 12pk,Safety_PPE,17,1,5.88,6,35112.0,396.0,95.41,C,19
+SKU-301,N95 Particulate Respirator Box,Safety_PPE,15,0,0.0,0,33792.0,0.0,97.0,C,20

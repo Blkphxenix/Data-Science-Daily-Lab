@@ -1,5 +1,5 @@
-﻿"department","encounters","net_expected","collected","ncr_pct","denial_rate_pct","avg_ar_days","contrib_margin","contrib_pct","denial_leakage_usd"
-"Cardiology","215","115050.18","89945.82","78.18","17.67","44.75","31965.45","35.54","18112.81"
-"Orthopedics","195","176101.29","145126.42","82.41","15.38","41.51","46794.56","32.24","20450.7"
-"Diagnostics_Imaging","211","172031.69","110793.74","64.4","31.75","52.39","27734.61","25.03","55400.3"
-"Primary_Care","139","30410.63","21894.26","72","25.18","48.4","5320.19","24.3","7217.41"
+department,encounters,gross_charges,contractual_adj,net_expected_revenue,collected_amount,direct_cost,contribution_margin,contribution_pct,fixed_overhead,operating_margin,net_collection_rate,denied_count,denial_rate_pct,first_pass_yield_pct,avg_days_in_ar,denial_leakage_usd
+Orthopedics,195,263370.0,87268.71,176101.29,145126.42,98331.86,46794.56,32.24,0.0,46794.56,82.41,30,15.38,68.21,41.51,20450.7
+Cardiology,215,177110.0,62059.82,115050.18,89945.82,57980.37,31965.45,35.54,0.0,31965.45,78.18,38,17.67,69.3,44.75,18112.81
+Diagnostics_Imaging,211,273030.0,100998.31,172031.69,110793.74,83059.13,27734.61,25.03,0.0,27734.61,64.4,67,31.75,59.24,52.39,55400.3
+Primary_Care,139,48420.0,18009.37,30410.63,21894.26,16574.07,5320.19,24.3,0.0,5320.19,72.0,35,25.18,64.75,48.4,7217.41

@@ -10,12 +10,16 @@ from __future__ import annotations
 from datetime import datetime
 from pathlib import Path
 import re
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
 import pandas as pd
 
 
 BASE_DIR = Path(__file__).parent
 RAW_DATA_PATH = BASE_DIR / "data" / "raw_ecommerce_orders_2026.csv"
 OUTPUT_DIR = BASE_DIR / "output"
+PLOTS_DIR = BASE_DIR / "plots"
 
 EMAIL_PATTERN = re.compile(r"^[^@\s]+@[^@\s]+\.[^@\s]+$")
 ISO_DATE_PATTERN = re.compile(r"^\d{4}-\d{2}-\d{2}$")
@@ -269,6 +273,138 @@ def sanitize_and_partition(
     )
 
 
+def generate_plots(
+    raw_count: int,
+    deduped_count: int,
+    clean_df: pd.DataFrame,
+    quarantine_df: pd.DataFrame,
+    reasons: dict[str, int],
+    plots_dir: Path = PLOTS_DIR,
+) -> None:
+    """Export 200-DPI Bronze-to-Silver ETL funnel, quarantine Pareto, and country charts."""
+    plots_dir.mkdir(parents=True, exist_ok=True)
+    plt.rcParams.update({"font.sans-serif": "DejaVu Sans", "axes.edgecolor": "#CBD5E1"})
+
+    # Chart 1: ETL Record Funnel & Quarantine Reasons Pareto
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(12.0, 4.5), dpi=200)
+    fig.patch.set_facecolor("#FFFFFF")
+
+    stages = ["Raw Bronze", "Sin Duplicados", "Clean Silver", "Cuarentena"]
+    counts = [raw_count, deduped_count, len(clean_df), len(quarantine_df)]
+    colors = ["#475569", "#334155", "#0F172A", "#DC2626"]
+    bars = ax1.bar(stages, counts, color=colors, width=0.55)
+    ax1.set_title("Embudo de Depuración Bronze -> Silver", fontsize=11, fontweight="bold", pad=10)
+    ax1.set_ylabel("Número de Registros")
+    ax1.set_ylim(0, raw_count * 1.16)
+    ax1.grid(axis="y", linestyle="--", alpha=0.45, color="#CBD5E1")
+    ax1.spines[["top", "right"]].set_visible(False)
+    for bar, val in zip(bars, counts):
+        ax1.text(
+            bar.get_x() + bar.get_width() / 2,
+            bar.get_height() + 12,
+            f"{val:,}",
+            ha="center",
+            fontsize=9,
+            fontweight="bold",
+            color="#0F172A",
+        )
+
+    label_map = {
+        "missing_gross_amount": "Monto bruto nulo",
+        "invalid_shipping_days": "Envío fuera de rango",
+        "invalid_or_missing_date": "Fecha inválida/nula",
+        "invalid_or_missing_email": "Email inválido/nulo",
+        "extreme_gross_outlier": "Outlier > 3x IQR",
+        "non_positive_gross_amount": "Monto bruto <= 0",
+        "discount_exceeds_gross": "Descuento > bruto",
+        "negative_discount": "Descuento negativo",
+        "unknown_country": "País desconocido",
+        "invalid_discount": "Descuento inválido",
+    }
+    sorted_reasons = sorted(reasons.items(), key=lambda item: item[1], reverse=False)
+    r_labels = [label_map.get(k, k) for k, _ in sorted_reasons]
+    r_vals = [v for _, v in sorted_reasons]
+    r_colors = ["#DC2626" if k == "extreme_gross_outlier" else "#334155" for k, _ in sorted_reasons]
+    hbars = ax2.barh(r_labels, r_vals, color=r_colors, height=0.62)
+    ax2.set_title("Causas de Aislamiento en Cuarentena (n=114)", fontsize=11, fontweight="bold", pad=10)
+    ax2.set_xlabel("Incidencias Detectadas")
+    ax2.set_xlim(0, max(r_vals) * 1.2)
+    ax2.grid(axis="x", linestyle="--", alpha=0.45, color="#CBD5E1")
+    ax2.spines[["top", "right"]].set_visible(False)
+    for bar, val in zip(hbars, r_vals):
+        ax2.text(
+            bar.get_width() + 0.4,
+            bar.get_y() + bar.get_height() / 2,
+            str(val),
+            va="center",
+            fontsize=8.5,
+            fontweight="bold",
+            color="#0F172A",
+        )
+
+    fig.tight_layout()
+    fig.savefig(plots_dir / "01_etl_funnel_and_quarantine_reasons.png", dpi=200, bbox_inches="tight")
+    plt.close(fig)
+
+    # Chart 2: Silver Clean Net Revenue & Delivery SLA by Country
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11.5, 4.3), dpi=200)
+    fig.patch.set_facecolor("#FFFFFF")
+
+    c_sum = (
+        clean_df.groupby("country")
+        .agg(
+            orders=("order_id", "count"),
+            net_rev_k=("net_amount_usd", lambda s: s.sum() / 1000.0),
+            avg_ship=("shipping_days", "mean"),
+        )
+        .sort_values("net_rev_k", ascending=False)
+        .reset_index()
+    )
+    b1 = ax1.bar(c_sum["country"], c_sum["net_rev_k"], color="#1E293B", width=0.52)
+    ax1.set_title("Ingreso Neto Conciliado (Silver) por País", fontsize=11, fontweight="bold", pad=10)
+    ax1.set_ylabel("Ingreso Neto ($ miles USD)")
+    ax1.set_ylim(0, c_sum["net_rev_k"].max() * 1.2)
+    ax1.grid(axis="y", linestyle="--", alpha=0.45, color="#CBD5E1")
+    ax1.spines[["top", "right"]].set_visible(False)
+    for bar, (_, row) in zip(b1, c_sum.iterrows()):
+        ax1.text(
+            bar.get_x() + bar.get_width() / 2,
+            bar.get_height() + 0.9,
+            f"${row['net_rev_k']:.1f}k\n({int(row['orders'])} órd.)",
+            ha="center",
+            fontsize=8.5,
+            fontweight="bold",
+            color="#0F172A",
+        )
+
+    ch_sum = (
+        clean_df.groupby("channel")
+        .agg(net_rev_k=("net_amount_usd", lambda s: s.sum() / 1000.0), avg_ticket=("net_amount_usd", "mean"))
+        .sort_values("net_rev_k", ascending=False)
+        .reset_index()
+    )
+    b2 = ax2.bar(ch_sum["channel"], ch_sum["net_rev_k"], color=["#0F172A", "#334155", "#64748B"], width=0.5)
+    ax2.set_title("Ingreso Neto y Ticket Medio por Canal", fontsize=11, fontweight="bold", pad=10)
+    ax2.set_ylabel("Ingreso Neto ($ miles USD)")
+    ax2.set_ylim(0, ch_sum["net_rev_k"].max() * 1.22)
+    ax2.grid(axis="y", linestyle="--", alpha=0.45, color="#CBD5E1")
+    ax2.spines[["top", "right"]].set_visible(False)
+    for bar, (_, row) in zip(b2, ch_sum.iterrows()):
+        ax2.text(
+            bar.get_x() + bar.get_width() / 2,
+            bar.get_height() + 1.2,
+            f"${row['net_rev_k']:.1f}k\n(ticket ${row['avg_ticket']:.0f})",
+            ha="center",
+            fontsize=8.5,
+            fontweight="bold",
+            color="#0F172A",
+        )
+
+    fig.tight_layout()
+    fig.savefig(plots_dir / "02_silver_revenue_by_country_channel.png", dpi=200, bbox_inches="tight")
+    plt.close(fig)
+
+
 def main() -> None:
     """Execute the end-to-end Bronze-to-Silver ETL pipeline and print quality audit."""
     raw_df = load_raw_orders()
@@ -278,6 +414,7 @@ def main() -> None:
     OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
     clean_df.to_csv(OUTPUT_DIR / "clean_orders_2026.csv", index=False)
     quarantine_df.to_csv(OUTPUT_DIR / "quarantine_orders_2026.csv", index=False)
+    generate_plots(len(raw_df), len(deduped_df), clean_df, quarantine_df, reasons)
 
     print("=== ETL & DATA QUALITY AUDIT ===")
     print(f"  raw_rows: {len(raw_df)}")

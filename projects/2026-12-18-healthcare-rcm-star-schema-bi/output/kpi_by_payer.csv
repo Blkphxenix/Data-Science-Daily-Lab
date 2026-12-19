@@ -1,7 +1,7 @@
-﻿"payer_id","payer_name","payer_class","encounters","gross_charges","net_expected","collected","ncr_pct","denial_rate_pct","avg_ar_days","denial_leakage_usd"
-"PAY-01","BlueShield Commercial PPO","Commercial_PPO","185","195880","145015","123354.3","85.06","12.97","31.54","17258.32"
-"PAY-02","Aetna Enterprise PPO","Commercial_PPO","151","159630","115096.03","98924.05","85.95","10.6","34.21","10017.04"
-"PAY-03","CarePlus Medicare Adv","Medicare_Advantage","168","169440","103383.7","76104.51","73.61","20.24","45.94","21065.29"
-"PAY-04","StateHealth Medicaid","Medicaid_Managed","101","86040","41443.9","24729.73","59.67","37.62","63.8","15529.51"
-"PAY-05","MetroCare Medicaid","Medicaid_Managed","90","91260","45522.99","28334.91","62.24","32.22","59.01","15049.5"
-"PAY-06","Uninsured Self-Pay","Self_Pay","65","59680","43132.17","16312.74","37.82","44.62","77.32","22261.56"
+payer_id,payer_name,payer_class,encounters,gross_charges,contractual_adj,net_expected_revenue,collected_amount,direct_cost,contribution_margin,contribution_pct,fixed_overhead,operating_margin,net_collection_rate,denied_count,denial_rate_pct,first_pass_yield_pct,avg_days_in_ar,denial_leakage_usd
+PAY-01,BlueShield Commercial PPO,Commercial_PPO,185,195880.0,50865.0,145015.0,123354.3,67248.6,56105.7,45.48,0.0,56105.7,85.06,24,12.97,76.22,31.54,17258.32
+PAY-02,Aetna Enterprise PPO,Commercial_PPO,151,159630.0,44533.97,115096.03,98924.05,55100.81,43823.24,44.3,0.0,43823.24,85.95,16,10.6,74.83,34.21,10017.04
+PAY-03,CarePlus Medicare Adv,Medicare_Advantage,168,169440.0,66056.3,103383.7,76104.51,56023.13,20081.38,26.39,0.0,20081.38,73.61,34,20.24,67.26,45.94,21065.29
+PAY-04,StateHealth Medicaid,Medicaid_Managed,101,86040.0,44596.1,41443.9,24729.73,28170.95,-3441.22,-13.92,0.0,-3441.22,59.67,38,37.62,48.51,63.8,15529.51
+PAY-05,MetroCare Medicaid,Medicaid_Managed,90,91260.0,45737.01,45522.99,28334.91,30162.85,-1827.94,-6.45,0.0,-1827.94,62.24,29,32.22,55.56,59.01,15049.5
+PAY-06,Uninsured Self-Pay,Self_Pay,65,59680.0,16547.83,43132.17,16312.74,19239.09,-2926.35,-17.94,0.0,-2926.35,37.82,29,44.62,47.69,77.32,22261.56

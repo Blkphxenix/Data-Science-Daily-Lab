@@ -10,6 +10,9 @@ from dataclasses import dataclass
 from pathlib import Path
 from statistics import mean, median
 from typing import Dict, List
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
 
 
 @dataclass(frozen=True)
@@ -161,12 +164,125 @@ def run_diagnostics(csv_path: Path, output_dir: Path) -> Dict[str, object]:
     return report
 
 
+def generate_plots(report: Dict[str, object], plots_dir: Path) -> None:
+    """Export 200-DPI patch compliance SLA breach and regional network telemetry charts."""
+    plots_dir.mkdir(parents=True, exist_ok=True)
+    plt.rcParams.update({"font.sans-serif": "DejaVu Sans", "axes.edgecolor": "#CBD5E1"})
+
+    patch_data = report["patch_compliance"]
+    sev_data = report["severity_breakdown"]
+    site_data = report["site_network_health"]
+
+    # Chart 1: Patch Status SLA Breach & Severity MTTR vs SLA Target
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11.8, 4.4), dpi=200)
+    fig.patch.set_facecolor("#FFFFFF")
+
+    p_order = ["Compliant", "Pending_Reboot", "Outdated_Critical"]
+    p_rates = [patch_data[k]["sla_breach_pct"] for k in p_order]
+    p_counts = [patch_data[k]["sla_breaches"] for k in p_order]
+    b1 = ax1.bar(p_order, p_rates, color=["#1E293B", "#EA580C", "#DC2626"], width=0.52)
+    ax1.set_title("Incumplimiento de SLA según Estado de Parches", fontsize=11, fontweight="bold", pad=10)
+    ax1.set_ylabel("Tasa de Breach SLA (%)")
+    ax1.set_ylim(0, 94)
+    ax1.grid(axis="y", linestyle="--", alpha=0.45, color="#CBD5E1")
+    ax1.spines[["top", "right"]].set_visible(False)
+    for bar, rate, cnt in zip(b1, p_rates, p_counts):
+        ax1.text(
+            bar.get_x() + bar.get_width() / 2,
+            bar.get_height() + 1.8,
+            f"{rate:.2f}%\n({cnt} breaches)",
+            ha="center",
+            fontsize=8.5,
+            fontweight="bold",
+            color="#0F172A",
+        )
+
+    s_order = ["P1_Critical", "P2_High", "P3_Medium", "P4_Low"]
+    s_rates = [sev_data[k]["sla_breach_pct"] for k in s_order]
+    s_hrs = [sev_data[k]["total_downtime_hrs"] for k in s_order]
+    b2 = ax2.bar(s_order, s_rates, color=["#DC2626", "#EA580C", "#334155", "#64748B"], width=0.54)
+    ax2.set_title("Tasa de Breach SLA y Downtime por Severidad ITSM", fontsize=11, fontweight="bold", pad=10)
+    ax2.set_ylabel("Tasa de Breach SLA (%)")
+    ax2.set_ylim(0, 56)
+    ax2.grid(axis="y", linestyle="--", alpha=0.45, color="#CBD5E1")
+    ax2.spines[["top", "right"]].set_visible(False)
+    for bar, rate, hrs in zip(b2, s_rates, s_hrs):
+        ax2.text(
+            bar.get_x() + bar.get_width() / 2,
+            bar.get_height() + 1.1,
+            f"{rate:.1f}%\n({hrs:.1f} h)",
+            ha="center",
+            fontsize=8.5,
+            fontweight="bold",
+            color="#0F172A",
+        )
+
+    fig.tight_layout()
+    fig.savefig(plots_dir / "01_patch_compliance_and_severity_sla.png", dpi=200, bbox_inches="tight")
+    plt.close(fig)
+
+    # Chart 2: Site Network Latency (Mean vs P95) & Regional SLA Breach Rate
+    fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11.8, 4.4), dpi=200)
+    fig.patch.set_facecolor("#FFFFFF")
+
+    sites = sorted(site_data.keys(), key=lambda k: site_data[k]["sla_breach_pct"], reverse=True)
+    mean_lat = [site_data[k]["mean_latency_ms"] for k in sites]
+    p95_lat = [site_data[k]["p95_latency_ms"] for k in sites]
+    x_pos = list(range(len(sites)))
+    w = 0.36
+    b_m = ax1.bar([x - w / 2 for x in x_pos], mean_lat, width=w, label="Latencia Media (ms)", color="#1E293B")
+    b_p = ax1.bar([x + w / 2 for x in x_pos], p95_lat, width=w, label="Latencia P95 (ms)", color="#DC2626")
+    ax1.set_xticks(x_pos)
+    ax1.set_xticklabels(sites)
+    ax1.set_title("Latencia de Red Media y P95 por Sitio", fontsize=11, fontweight="bold", pad=10)
+    ax1.set_ylabel("Latencia (ms)")
+    ax1.set_ylim(0, max(p95_lat) * 1.2)
+    ax1.grid(axis="y", linestyle="--", alpha=0.45, color="#CBD5E1")
+    ax1.spines[["top", "right"]].set_visible(False)
+    ax1.legend(frameon=False, fontsize=8.5)
+    for bar in list(b_m) + list(b_p):
+        ax1.text(
+            bar.get_x() + bar.get_width() / 2,
+            bar.get_height() + 2.0,
+            f"{bar.get_height():.0f}",
+            ha="center",
+            fontsize=8,
+            fontweight="bold",
+            color="#0F172A",
+        )
+
+    site_breach = [site_data[k]["sla_breach_pct"] for k in sites]
+    site_loss = [site_data[k]["mean_pkt_loss_pct"] for k in sites]
+    s_colors = ["#DC2626" if k == "onprem-dc2" else "#334155" for k in sites]
+    b_sb = ax2.bar(sites, site_breach, color=s_colors, width=0.52)
+    ax2.set_title("Breach SLA y Pérdida de Paquetes por Sitio", fontsize=11, fontweight="bold", pad=10)
+    ax2.set_ylabel("Tasa de Breach SLA (%)")
+    ax2.set_ylim(0, max(site_breach) * 1.25)
+    ax2.grid(axis="y", linestyle="--", alpha=0.45, color="#CBD5E1")
+    ax2.spines[["top", "right"]].set_visible(False)
+    for bar, br, loss in zip(b_sb, site_breach, site_loss):
+        ax2.text(
+            bar.get_x() + bar.get_width() / 2,
+            bar.get_height() + 1.2,
+            f"{br:.1f}%\n(loss {loss:.2f}%)",
+            ha="center",
+            fontsize=8.5,
+            fontweight="bold",
+            color="#0F172A",
+        )
+
+    fig.tight_layout()
+    fig.savefig(plots_dir / "02_site_latency_and_sla_breach.png", dpi=200, bbox_inches="tight")
+    plt.close(fig)
+
+
 if __name__ == "__main__":
     base = Path(__file__).resolve().parent
     summary = run_diagnostics(
         csv_path=base / "data" / "server_telemetry_incidents_2026.csv",
         output_dir=base / "output",
     )
+    generate_plots(summary, base / "plots")
     print(
         f"Events: {summary['total_events']} | "
         f"SLA Compliance: {summary['sla_compliance_pct']}% | "

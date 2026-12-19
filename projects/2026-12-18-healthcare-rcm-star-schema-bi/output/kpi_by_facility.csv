@@ -1,5 +1,5 @@
-﻿"facility_id","facility_name","encounters","net_expected","collected","ncr_pct","denial_rate_pct","fpy_pct","avg_ar_days","denial_leakage_usd","contrib_margin","operating_margin"
-"FAC-01","North Metro Clinic","186","108093.92","85815.72","79.39","15.59","70.97","43.23","18687.14","28831.76","13831.76"
-"FAC-02","Central Specialty Hub","237","197433.27","160213.81","81.15","16.46","69.62","41.96","26019.74","58096.31","37096.31"
-"FAC-03","South Urgent & Imaging","190","106215.11","55138.1","51.91","41.58","48.42","59.28","45286.19","445.61","-12754.39"
-"FAC-04","West Outpatient Pavilion","147","81851.49","66592.61","81.36","15.65","73.47","42.5","11188.15","24441.13","10641.13"
+facility_id,facility_name,encounters,gross_charges,contractual_adj,net_expected_revenue,collected_amount,direct_cost,contribution_margin,contribution_pct,fixed_overhead,operating_margin,net_collection_rate,denied_count,denial_rate_pct,first_pass_yield_pct,avg_days_in_ar,denial_leakage_usd
+FAC-01,North Metro Clinic,186,166310.0,58216.08,108093.92,85815.72,56983.96,28831.76,33.6,15000.0,13831.76,79.39,29,15.59,70.97,43.23,18687.14
+FAC-02,Central Specialty Hub,237,295050.0,97616.73,197433.27,160213.81,102117.5,58096.31,36.26,21000.0,37096.31,81.15,39,16.46,69.62,41.96,26019.74
+FAC-03,South Urgent & Imaging,190,175860.0,69644.89,106215.11,55138.1,54692.49,445.61,0.81,13200.0,-12754.39,51.91,79,41.58,48.42,59.28,45286.19
+FAC-04,West Outpatient Pavilion,147,124710.0,42858.51,81851.49,66592.61,42151.48,24441.13,36.7,13800.0,10641.13,81.36,23,15.65,73.47,42.5,11188.15

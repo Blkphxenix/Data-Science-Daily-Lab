@@ -1,0 +1,13 @@
+feature,beta_log_odds,odds_ratio
+num__credit_score,-1.0352,0.355
+num__dti_pct,0.673,1.96
+num__delinquencies_24m,0.6487,1.913
+num__credit_utilization_pct,0.5806,1.787
+cat__loan_purpose_Equipment_Lease,-0.2784,0.757
+cat__loan_purpose_Working_Capital,0.2193,1.245
+cat__channel_Partner_POS,0.1566,1.17
+cat__channel_Web_Direct,-0.1338,0.875
+cat__loan_purpose_Debt_Consolidation,0.1025,1.108
+num__employment_years,-0.0853,0.918
+num__term_months,0.0642,1.066
+num__loan_to_income_ratio,0.0099,1.01
