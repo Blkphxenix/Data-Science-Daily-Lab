@@ -1,0 +1,142 @@
+reading_id,reading_date_raw,meter_code_raw,grid_region_raw,kwh_consumed_raw,gross_charge_raw,credit_raw,power_factor_raw,quarantine_reasons
+SMR-2026-0477,2026-11-15,MTR-44772,South,"1,313.09 kWh",$209.27,340.80,0.978,credit_exceeds_gross
+SMR-2026-0372,2026/11/21, mtr-37084 ,East,N/A,157.41,0.00,0.973,missing_kwh
+SMR-2026-0761,2026-10-22,MTR-65496,Center,-42.50,721.46,0.00,0.898,non_positive_kwh
+SMR-2026-0799,2026-08-07,MTR-68284,Norte,,324.70,0.00,0.896,missing_kwh
+SMR-2026-0108,2026-11-14,MTR-17831,South,N/A,92.50,0.00,0.967,missing_kwh
+SMR-2026-0411,2026/11/27,MTR-39960,North,1101.39,184.21,-29.25,0.918,negative_credit
+SMR-2026-0526,2026-09-27,MTR-48374,East,1461.10,,0.00,0.930,missing_gross_charge
+SMR-2026-0390,2026-11-29,MTR-38430,South,5316.44,-125.40,0.00,0.907,non_positive_gross_charge
+SMR-2026-0234,2026-11-25,MTR-27047,South,-42.50,321.25,0.00,0.904,non_positive_kwh
+SMR-2026-0695,2026-10-28,MTR-60682,North,"85,813.22 kWh",11584.78,0.00,0.834,extreme_kwh_outlier
+SMR-2026-0167,2026-07-08,MTR-22151,North,6157.38,-125.40,0.00,0.838,non_positive_gross_charge
+SMR-2026-0145,2026-11-30,ERR01,East,1540.82,246.38,0.00,0.958,invalid_meter_code
+SMR-2026-0253,2026-02-30,MTR-28401,North,5135.42,696.49,0.00,0.827,invalid_or_missing_date
+SMR-2026-0431,2026-11-03,MTR-41402,North,4778.91,-125.40,82.46,0.800,non_positive_gross_charge
+SMR-2026-0386,2026-02-30,MTR-38132,south,"4,624.61 kWh",629.31,$83.43,0.947,invalid_or_missing_date
+SMR-2026-0103,2026-07-01,MTR-17452,NTE,-185.00,82.50,0.00,0.949,non_positive_kwh
+SMR-2026-0183,10/13/2026,MTR-23310,Center,"34,400.36 kWh",5676.06,0.00,0.931,extreme_kwh_outlier
+SMR-2026-0055,09/30/2026,MTR-13955,OFFGRID,6552.27,861.30,0.00,0.827,unknown_grid_region
+SMR-2026-0622,,MTR-55344,North,867.15,112.65,0.00,0.962,invalid_or_missing_date
+SMR-2026-0105,2026/10/09,MTR-17594,East,1082.77,$179.89,0.00,-0.150,invalid_power_factor
+SMR-2026-0609,2026-11-03,MTR-54399,North,,227.12,0.00,0.863,missing_kwh
+SMR-2026-0412,2026-11-30,MTR-40010,North,1838.76,0.00,0.00,0.909,non_positive_gross_charge
+SMR-2026-0752,2026-07-02,MTR-64851,North,539.68,66.23,0.00,-0.150,invalid_power_factor
+SMR-2026-0051,12/05/2026,MTR-13676,East,N/A,579.11,0.00,0.822,missing_kwh
+SMR-2026-0783,2026-09-03, mtr-67128 ,South,"55,117.64 kWh",9094.41,0.00,0.927,extreme_kwh_outlier
+SMR-2026-0204,2026-09-09,MTR-24849,South,N/A,474.92,26.53,0.871,missing_kwh
+SMR-2026-0193,2026-11-18,MTR-24047,North,"105,681.00 kWh",14266.94,0.00,0.861,extreme_kwh_outlier
+SMR-2026-0050,,MTR-13590,South,1197.85,191.99,10.48,0.950,invalid_or_missing_date
+SMR-2026-0714,2026-09-25,MTR-62087,North,N/A,239.13,0.00,0.931,missing_kwh
+SMR-2026-0229,2026-07-17, mtr-26690 ,East,"32,859.49 kWh",5421.82,0.00,0.917,extreme_kwh_outlier
+SMR-2026-0713,2026-10-31,MTR-62020,East,"42,009.82 kWh",6931.62,28.41,0.938,extreme_kwh_outlier
+SMR-2026-0066,2026-10-26,MTR-14754,Center,0.00,113.65,0.00,0.990,non_positive_kwh
+SMR-2026-0356,2026/11/06, mtr-35916 ,Center,1707.41,$286.91,0.00,1.380,invalid_power_factor
+SMR-2026-0329,13/45/2026, mtr-33992 ,North,573.50,74.32,0.00,0.942,invalid_or_missing_date
+SMR-2026-0749,2026-10-31,MTR-64636,Center,1308.22,164.83,-73.27,0.959,negative_credit
+SMR-2026-0400,2026/08/04,MTR-39162, norte ,1787.45,301.28,0.00,-0.150,invalid_power_factor
+SMR-2026-0149,10/13/2026,MTR-20817,North,1686.04,275.97,-27.54,0.922,negative_credit
+SMR-2026-0058,2026-10-30, mtr-14187 ,Center,"42,047.04 kWh",6937.76,0.00,0.930,extreme_kwh_outlier
+SMR-2026-0347,2026-09-06,, norte ,6234.90,814.07,0.00,0.797,invalid_meter_code
+SMR-2026-0653,2026-11-15,MTR-57615,Sur,833.58,101.66,-30.90,0.938,negative_credit
+SMR-2026-0165,2026-08-20,MTR-21990,South,-185.00,$509.61,0.00,0.939,non_positive_kwh
+SMR-2026-0536,2026-11-21,MTR-49088,EXT,3726.51,491.31,0.00,0.874,unknown_grid_region
+SMR-2026-0732,,MTR-63402,North,1261.96,215.34,0.00,0.981,invalid_or_missing_date
+SMR-2026-0717,2026/09/10,MTR-62276,Center,"17,952.17 kWh","$2,244.02",12.32,0.965,extreme_kwh_outlier
+SMR-2026-0438,2026-09-05,MTR-41939,OFFGRID,"1,409.86 kWh",226.97,0.00,0.990,unknown_grid_region
+SMR-2026-0459,2026-08-15,,South,1040.24,169.00,15.31,0.983,invalid_meter_code
+SMR-2026-0010,07/14/2026,MTR-XYZ,North,1131.36,180.33,20.00,0.971,invalid_meter_code
+SMR-2026-0719,2026/10/08,MTR-62438,North,,708.61,0.00,0.902,missing_kwh
+SMR-2026-0196,10/14/2026,MTR-24241,South,2144.44,365.28,-35.63,0.986,negative_credit
+SMR-2026-0272,2026-07-20, mtr-29797 ,North,4891.57,672.62,0.00,0.240,invalid_power_factor
+SMR-2026-0533,2026-07-24,MTR-48855,CTR,996.21,-125.40,0.00,0.986,non_positive_gross_charge
+SMR-2026-0505,07/09/2026, mtr-46804 ,North,0.00,71.85,9.65,0.939,non_positive_kwh
+SMR-2026-0624,2026-07-03, mtr-55491 ,East,"64,155.36 kWh","$10,585.63",0.00,0.897,extreme_kwh_outlier
+SMR-2026-0160,2026-09-22,MTR-21652,North,N/A,$117.13,0.00,0.932,missing_kwh
+SMR-2026-0210,10/04/2026, mtr-25297 ,centro ,"1,915.13 kWh",$313.71,0.00,0.410,invalid_power_factor
+SMR-2026-0191,2026-12-08, mtr-23889 ,North,"4,386.74 kWh",$613.87,0.00,-0.150,invalid_power_factor
+SMR-2026-0120,2026-11-07,BAD-MTR,East,1252.30,205.96,0.00,0.963,invalid_meter_code
+SMR-2026-0720,2026-07-27,MTR-62509,North,N/A,572.86,$34.73,0.810,missing_kwh
+SMR-2026-0506,2026-10-08,MTR-46891,east,959.83 kWh,0.00,0.00,0.936,non_positive_gross_charge
+SMR-2026-0262,2026-12-03,BAD-MTR,North,644.84,77.84,0.00,0.914,invalid_meter_code
+SMR-2026-0211,2026/08/18,MTR-25341, sur,1780.05,$293.39,34.19,-0.150,invalid_power_factor
+SMR-2026-0395,N/A,MTR-38766,North,1537.43,256.27,33.38,0.949,invalid_or_missing_date
+SMR-2026-0335,2026-08-16,MTR-34419,Unknown_Zone,4127.28,572.60,$28.08,0.811,unknown_grid_region
+SMR-2026-0747,11/18/2026, mtr-64465 ,Center,0.00,576.68,0.00,0.843,non_positive_kwh
+SMR-2026-0044,2026-07-05,MTR-13170,East,-42.50,193.71,0.00,0.931,non_positive_kwh
+SMR-2026-0027,09/07/2026,MTR-11901,North,653.28,82.62,0.00,1.380,invalid_power_factor
+SMR-2026-0014,2026-10-03,MTR-10987,EXT,6514.84,$899.17,0.00,0.816,unknown_grid_region
+SMR-2026-0552,,MTR-50251, norte ,1187.98,198.19,0.00,0.929,invalid_or_missing_date
+SMR-2026-0597,11/09/2026,MTR-53528,Center,1857.81,309.20,0.00,1.190,invalid_power_factor
+SMR-2026-0389,2026-12-12,MTR-38325,East,"62,273.61 kWh",10275.15,22.04,0.931,extreme_kwh_outlier
+SMR-2026-0793,N/A,MTR-67844,NTE,"4,064.76 kWh",558.86,62.10,0.780,invalid_or_missing_date
+SMR-2026-0408,08/30/2026,MTR-39757,north,0.00,124.86,0.00,0.962,non_positive_kwh
+SMR-2026-0437,09/22/2026,MTR-41838,Center,3824.81,$499.41,540.83,0.900,credit_exceeds_gross
+SMR-2026-0665,2026-07-19,MTR-58490,EXT,897.26,$108.87,11.42,0.899,unknown_grid_region
+SMR-2026-0326,2026-11-15,MTR-33772,centro ,"24,566.46 kWh",4053.47,0.00,0.940,extreme_kwh_outlier
+SMR-2026-0512,,MTR-47339,East,5082.14,669.64,0.00,0.917,invalid_or_missing_date
+SMR-2026-0594,09/15/2026,MTR-53294,EXT,1462.18,$237.59,13.63,0.901,unknown_grid_region
+SMR-2026-0177,2026-11-11,MTR-22873,North,1065.66,N/A,11.15,0.942,missing_gross_charge
+SMR-2026-0651,2026-02-30,MTR-57480,North,940.78,$150.85,0.00,0.920,invalid_or_missing_date
+SMR-2026-0243,2026-10-08,MTR-27695,Center,-185.00,95.86,0.00,0.911,non_positive_kwh
+SMR-2026-0179,2026-10-27,MTR-23024,OFFGRID,1968.68,332.31,0.00,0.945,unknown_grid_region
+SMR-2026-0199,2026-08-21,BAD-MTR,Center,"1,717.50 kWh",282.38,11.54,0.891,invalid_meter_code
+SMR-2026-0068,08/18/2026,ERR01,Center,1236.20,207.02,0.00,0.990,invalid_meter_code
+SMR-2026-0642,2026-10-14, mtr-56829 ,North,733.51,94.35,129.60,0.901,credit_exceeds_gross
+SMR-2026-0656,2026/10/24,MTR-57856,South,"1,677.99 kWh",-125.40,0.00,0.917,non_positive_gross_charge
+SMR-2026-0169,2026-09-17,MTR-22274,South,1298.56,166.82,-17.88,0.966,negative_credit
+SMR-2026-0592,2026-08-29,MTR-53151,Norte,1242.99,206.41,0.00,0.410,invalid_power_factor
+SMR-2026-0135,2026/09/12,MTR-19823,South,1150.35,$148.72,-80.87,0.957,negative_credit
+SMR-2026-0698,2026-12-02, mtr-60885 ,North,N/A,347.62,27.89,0.952,missing_kwh
+SMR-2026-0166,2026-11-06,MTR-22065,East,N/A,88.46,0.00,0.945,missing_kwh
+SMR-2026-0212,2026-12-11,MTR-25417,North,180.00,,0.00,0.990,missing_gross_charge
+SMR-2026-0299,2026-07-17,MTR-31764,Center,"39,193.62 kWh",6466.95,0.00,0.958,extreme_kwh_outlier
+SMR-2026-0205,2026/10/01, mtr-24915 ,East,1810.85,-125.40,0.00,0.945,non_positive_gross_charge
+SMR-2026-0569,2026/10/09,MTR-51500,OFFGRID,5733.83,756.32,0.00,0.800,unknown_grid_region
+SMR-2026-0418,12/01/2026,MTR-40449,North,N/A,165.03,13.01,0.874,missing_kwh
+SMR-2026-0681,2026-11-24,MTR-XYZ,East,2906.51,397.69,0.00,0.879,invalid_meter_code
+SMR-2026-0294,2026/10/17,MTR-31399,East,3774.44,494.10,0.00,0.240,invalid_power_factor
+SMR-2026-0507,08/30/2026,MTR-46951, sur,1545.00,258.26,305.56,0.904,credit_exceeds_gross
+SMR-2026-0789,2026-11-16,MTR-67571,North,"1,200.41 kWh",$202.29,302.43,0.917,credit_exceeds_gross
+SMR-2026-0113,2026-08-23,BAD-MTR,North,4897.55,682.62,51.41,0.866,invalid_meter_code
+SMR-2026-0688,,MTR-60174,Center,"1,581.33 kWh",266.92,30.27,0.928,invalid_or_missing_date
+SMR-2026-0705,2026/07/04,MTR-61424,South,"17,518.12 kWh",2189.76,$5.93,0.917,extreme_kwh_outlier
+SMR-2026-0332,2026-11-05,MTR-34164,NTE,,655.66,0.00,0.784,missing_kwh
+SMR-2026-0081,2026-11-14,MTR-15883,Center,-185.00,246.57,0.00,0.946,non_positive_kwh
+SMR-2026-0175,13/45/2026,MTR-22718,North,1290.88,163.82,0.00,0.973,invalid_or_missing_date
+SMR-2026-0348,08/28/2026,MTR-35360,South,4285.71,569.85,-59.49,0.883,negative_credit
+SMR-2026-0663,08/28/2026,MTR-58369,Center,1552.65,255.20,381.67,0.916,credit_exceeds_gross
+SMR-2026-0416,2026-11-18,MTR-40332,East,,410.86,$38.60,0.873,missing_kwh
+SMR-2026-0574,2026-08-28,MTR-51857,EST,4013.96,538.38,608.92,0.812,credit_exceeds_gross
+SMR-2026-0495,2026-11-19,MTR-46093,North,"4,806.38 kWh",639.18,0.00,1.380,invalid_power_factor
+SMR-2026-0429,2026/07/22,MTR-41247,Center,663.99,$85.98,0.00,1.190,invalid_power_factor
+SMR-2026-0402,2026-08-28,MTR-39281,OFFGRID,"1,437.26 kWh",237.16,13.72,0.912,unknown_grid_region
+SMR-2026-0417,11/13/2026,MTR-40381,North,"133,816.54 kWh",18065.23,0.00,0.947,extreme_kwh_outlier
+SMR-2026-0190,2026-07-23, mtr-23825 ,center,"120,619.81 kWh",16283.67,69.44,0.811,extreme_kwh_outlier
+SMR-2026-0430,2026-10-29,,Norte,1558.68,257.75,0.00,0.924,invalid_meter_code
+SMR-2026-0216,2026-07-17,MTR-25708,North,-42.50,158.21,0.00,0.963,non_positive_kwh
+SMR-2026-0275,2026-08-16,MTR-30004,North,788.08 kWh,N/A,0.00,0.972,missing_gross_charge
+SMR-2026-0701,2026-02-30,MTR-61116,East,688.06 kWh,$87.16,0.00,0.988,invalid_or_missing_date
+SMR-2026-0635,2026-10-26,MTR-56328,South,,243.98,0.00,0.903,missing_kwh
+SMR-2026-0307,2026-09-07,MTR-32340,Center,N/A,$153.16,0.00,0.990,missing_kwh
+SMR-2026-0504,2026-10-12, mtr-46740 ,South,"1,101.88 kWh",$139.41,6.05,-0.150,invalid_power_factor
+SMR-2026-0691,2026-09-04,MTR-60387,South,1221.39,$201.25,239.86,0.925,credit_exceeds_gross
+SMR-2026-0494,2026-07-22,MTR-46018, norte ,815.69,136.89,0.00,-0.150,invalid_power_factor
+SMR-2026-0153,2026-12-10,MTR-21099,North,4593.06,0.00,0.00,0.858,non_positive_gross_charge
+SMR-2026-0354,N/A,MTR-35807,Sur,"1,839.03 kWh",308.05,15.24,0.954,invalid_or_missing_date
+SMR-2026-0534,2026-09-29, mtr-48945 ,North,1436.14,243.28,0.00,1.380,invalid_power_factor
+SMR-2026-0162,13/45/2026,MTR-21776,South,4966.79,$676.51,0.00,0.840,invalid_or_missing_date
+SMR-2026-0345,2026/09/28,MTR-XYZ,Center,838.07 kWh,103.41,0.00,0.972,invalid_meter_code
+SMR-2026-0373,2026-07-07, mtr-37201 ,NTE,1693.43,269.11,294.35,0.919,credit_exceeds_gross
+SMR-2026-0370,2026-10-08,MTR-36945,center,N/A,94.96,0.00,0.967,missing_kwh
+SMR-2026-0738,,MTR-63850,north,1542.44,$250.61,0.00,0.900,invalid_or_missing_date
+SMR-2026-0535,2026-07-28,MTR-49001,East,0.00,618.65,0.00,0.898,non_positive_kwh
+SMR-2026-0767,2026-11-23,MTR-65947,Center,2013.09,322.36,42.33,0.240,invalid_power_factor
+SMR-2026-0281,,MTR-30443,Center,918.02,$155.42,0.00,0.906,invalid_or_missing_date
+SMR-2026-0065,2026-08-19, mtr-14700 ,Centro,0.00,306.61,0.00,0.990,non_positive_kwh
+SMR-2026-0501,2026-12-12,BAD-MTR,North,1260.27,204.62,0.00,0.931,invalid_meter_code
+SMR-2026-0518,2026-08-02, mtr-47786 ,North,1162.30,,0.00,0.950,missing_gross_charge
+SMR-2026-0404,10/25/2026,MTR-39452,Centro,,240.45,26.62,0.902,missing_kwh
+SMR-2026-0586,2026-11-01,MTR-52725,Center,N/A,267.13,19.42,0.885,missing_kwh
+SMR-2026-0503,2026-11-13,,Centro,625.48,79.70,0.00,0.956,invalid_meter_code
+SMR-2026-0220,2026-12-02, mtr-26013 ,South,"42,827.86 kWh",7066.60,0.00,0.949,extreme_kwh_outlier
