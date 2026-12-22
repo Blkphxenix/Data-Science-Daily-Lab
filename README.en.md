@@ -32,7 +32,7 @@ Hands-on technical practice notebook built by **Julián E. De La Cruz (`@Blkphxe
 
 ---
 
-## Practice Catalog (9 Completed Exercises)
+## Practice Catalog (10 Completed Exercises)
 
 | # | Date | Practice Case | Track | Tools | What Was Practiced & Verified Takeaway |
 | :-: | :---: | :--- | :---: | :--- | :--- |
@@ -45,6 +45,7 @@ Hands-on technical practice notebook built by **Julián E. De La Cruz (`@Blkphxe
 | **07** | `2026-12-19` | [EdTech Cohort Completion & Early Engagement EDA](./projects/2026-12-19-edtech-cohort-completion-eda/README.en.md) | `EDA` | `Python` · `Pandas` | Quarterly cohort & study-modality breakdown (`n=720`): measured how 14-day onboarding activity (`>=4` sessions) impacts course completion and tuition refunds. |
 | **08** | `2026-12-20` | [Smart-Grid Commercial Energy Metering & Tariff Billing ETL](./projects/2026-12-20-smart-grid-metering-etl-quality/README.en.md) | `ETL` | `Python` · `Pandas` | AMI meter reading cleanup (`840` rows): parsed embedded unit strings (`kWh`/`$`), dropped `40` gateway retries, and imputed missing power-factor values by tier median. |
 | **09** | `2026-12-21` | [Active Directory, VPN & Bastion Auth Log Anomaly Audit](./projects/2026-12-21-ad-vpn-auth-log-anomaly-audit/README.en.md) | `IT` | `PowerShell` · `Python` | Authentication log audit (`760` events): flagged legacy MFA bypasses, brute-force bursts, impossible-travel logins (`>850 km/h`), and privileged SLA delays. |
+| **10** | `2026-12-22` | [Hospitality Revenue Management, Channel Net Yield & Guest RFM Analytics](./projects/2026-12-22-hospitality-revpar-channel-rfm-sql/README.en.md) | `SQL` | `SQL` · `Python` | 4-table relational model (`720` bookings): guest RFM scoring via `NTILE(4)`, monthly trends via `LAG()`, and Pareto isolation of OTA commission and cancellation leakage (`76.06%` of lost revenue). |
 
 ---
 

@@ -1,0 +1,6 @@
+channel_id,channel_name,channel_group,commission_rate_pct,total_bookings,completed_stays,cancelled_bookings,cancellation_rate_pct,avg_lead_days,booked_gross_revenue,realized_room_revenue,ancillary_revenue,commission_cost,net_revenue,lost_revenue,avg_guest_nps,net_capture_vs_booked_pct,net_yield_on_realized_pct,net_revenue_share_pct,lost_revenue_share_pct
+CH-WEB,Direct Web & App,Direct,2.5,164,146,18,10.98,17.3,96355.78,86323.45,14796.49,2158.15,98961.79,10032.33,8.63,102.7,97.87,27.19,9.66
+CH-OTA1,Booking.com OTA,OTA,18.0,200,142,58,29.0,26.4,138284.5,96708.77,14740.56,17407.55,94041.78,41575.73,7.65,68.01,84.38,25.84,40.02
+CH-CORP,Corporate Contract,B2B_Direct,0.0,151,139,12,7.95,10.3,64737.45,60022.82,8564.4,0.0,68587.22,4714.63,8.65,105.95,100.0,18.84,4.54
+CH-OTA2,Expedia Group OTA,OTA,21.0,118,79,39,33.05,23.9,94465.0,57025.47,9401.51,11975.32,54451.66,37439.53,7.62,57.64,81.97,14.96,36.04
+CH-GDS,Travel Agency GDS,Agency,11.5,87,72,15,17.24,20.3,56422.21,46298.79,6980.26,5324.33,47954.72,10123.42,7.68,84.99,90.01,13.17,9.74

@@ -1,0 +1,6 @@
+net_rev_rank,property_id,property_name,property_tier,region,total_rooms,total_bookings,completed_stays,cancelled_bookings,cancellation_rate_pct,realized_room_nights,realized_adr_usd,realized_total_gross,commission_cost,net_revenue,lost_revenue,ota_booking_share_pct,avg_guest_nps,net_revpar_usd,total_leakage_share_pct
+1,PROP-CUN,Cancun Coral Resort,Resort,South,220,185,131,54,29.19,673,237.01,192602.57,21276.65,171325.92,66979.78,64.32,7.66,4.26,62.7
+2,PROP-GDL,Guadalajara Suites,Extended_Stay,West,140,131,103,28,21.37,634,113.74,79240.61,5947.42,73293.19,20052.84,38.93,8.15,2.86,18.47
+3,PROP-CDX,CDMX Reforma Business,Business,Central,180,185,159,26,14.05,419,149.6,71316.52,5345.72,65970.8,10101.8,37.84,8.24,2.0,10.98
+4,PROP-MTY,Monterrey Industrial Hub,Business,North,160,112,102,10,8.93,287,139.07,44590.51,3073.69,41516.82,2651.78,30.36,8.36,1.42,4.07
+5,PROP-AIR,AICM Airport Transit,Airport_Transit,Central,150,107,83,24,22.43,116,104.89,13112.31,1221.87,11890.44,4099.44,41.12,8.42,0.43,3.78

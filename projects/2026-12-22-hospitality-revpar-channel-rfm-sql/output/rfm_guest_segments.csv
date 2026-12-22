@@ -1,0 +1,5 @@
+rfm_segment,guests_count,guests_pct,total_net_revenue,net_revenue_share_pct,avg_recency_days,avg_completed_stays,avg_monetary_rev,total_lost_revenue,cancellation_rate_pct,ota_booking_share_pct
+Loyal_Guests,34,28.33,127190.17,34.94,25.9,6.56,3740.89,36307.63,18.32,35.16
+Champions,22,18.33,123452.46,33.92,8.9,7.82,5611.48,31125.52,20.0,42.79
+At_Risk,20,16.67,68278.86,18.76,89.7,4.35,3413.94,18776.47,15.53,59.22
+Hibernating,44,36.67,45075.68,12.38,102.8,2.18,1024.45,17676.02,25.58,53.49

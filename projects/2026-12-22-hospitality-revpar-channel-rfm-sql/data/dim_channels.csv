@@ -1,0 +1,6 @@
+channel_id,channel_name,channel_group,commission_rate,cancel_policy
+CH-WEB,Direct Web & App,Direct,0.025,Moderate_48h
+CH-CORP,Corporate Contract,B2B_Direct,0.0,Contract_Flexible
+CH-OTA1,Booking.com OTA,OTA,0.18,Free_Cancel_24h
+CH-OTA2,Expedia Group OTA,OTA,0.21,Free_Cancel_24h
+CH-GDS,Travel Agency GDS,Agency,0.115,Standard_72h

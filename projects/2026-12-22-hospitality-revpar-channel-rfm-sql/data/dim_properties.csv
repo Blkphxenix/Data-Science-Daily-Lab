@@ -1,0 +1,6 @@
+property_id,property_name,property_tier,region,total_rooms,base_adr_usd
+PROP-CDX,CDMX Reforma Business,Business,Central,180,148.0
+PROP-CUN,Cancun Coral Resort,Resort,South,220,218.0
+PROP-GDL,Guadalajara Suites,Extended_Stay,West,140,114.0
+PROP-MTY,Monterrey Industrial Hub,Business,North,160,136.0
+PROP-AIR,AICM Airport Transit,Airport_Transit,Central,150,102.0

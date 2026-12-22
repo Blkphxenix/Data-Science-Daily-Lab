@@ -1,0 +1,121 @@
+guest_id,guest_name,loyalty_tier,guest_segment,country,cohort_month
+GST-0001,Ricardo Herrera,Silver,Leisure,US,2026-07
+GST-0002,Constructora Andina #02,Non_Member,Corporate,US,2026-08
+GST-0003,Industrias Azteca #03,Platinum,Corporate,CO,2026-07
+GST-0004,Valeria Rojas,Non_Member,Leisure,ES,2026-06
+GST-0005,Sofía Herrera,Silver,Leisure,MX,2026-06
+GST-0006,Sofía Herrera,Silver,Leisure,ES,2026-06
+GST-0007,Transporte Soluciones #07,Gold,Corporate,MX,2026-07
+GST-0008,Grupo Integral #08,Gold,Corporate,CO,2026-08
+GST-0009,Miguel Vargas,Platinum,Leisure,MX,2026-08
+GST-0010,Andrea Mendoza,Silver,Leisure,MX,2026-06
+GST-0011,Carlos Delgado,Silver,Leisure,MX,2026-07
+GST-0012,Grupo Horizonte #12,Silver,Corporate,CA,2026-07
+GST-0013,Ingeniería Horizonte #13,Silver,Corporate,ES,2026-08
+GST-0014,Miguel Campos,Non_Member,Leisure,US,2026-06
+GST-0015,Carlos Ibarra,Silver,Leisure,MX,2026-08
+GST-0016,Industrias Pacífico #16,Platinum,Corporate,CA,2026-07
+GST-0017,Transporte Global #17,Gold,Corporate,MX,2026-06
+GST-0018,Natalia Morales,Silver,Leisure,CA,2026-06
+GST-0019,Constructora Global #19,Silver,Corporate,MX,2026-06
+GST-0020,Alimentos Horizonte #20,Silver,Corporate,MX,2026-06
+GST-0021,Alejandro Delgado,Non_Member,Leisure,CA,2026-07
+GST-0022,Andrea Salazar,Non_Member,Leisure,MX,2026-06
+GST-0023,Roberto Fuentes,Non_Member,Leisure,US,2026-06
+GST-0024,Sistemas Azteca #24,Platinum,Corporate,MX,2026-07
+GST-0025,Global Events 25,Silver,Group_Event,MX,2026-06
+GST-0026,Javier Herrera,Non_Member,Leisure,MX,2026-06
+GST-0027,Alimentos Andina #27,Gold,Corporate,MX,2026-08
+GST-0028,Diego Paredes,Non_Member,Leisure,CA,2026-07
+GST-0029,Camila Rojas,Platinum,Leisure,CA,2026-06
+GST-0030,Diego Aguilar,Silver,Leisure,US,2026-08
+GST-0031,Transporte Horizonte #31,Platinum,Corporate,MX,2026-08
+GST-0032,Paola Aguilar,Silver,Leisure,CO,2026-06
+GST-0033,Elena Silva,Platinum,Leisure,CO,2026-08
+GST-0034,Carlos Aguilar,Silver,Leisure,MX,2026-07
+GST-0035,Sofía Cárdenas,Non_Member,Leisure,MX,2026-07
+GST-0036,Diego Rojas,Non_Member,Leisure,US,2026-08
+GST-0037,Sofía Rojas,Silver,Leisure,US,2026-08
+GST-0038,Logística Vanguardia #38,Gold,Corporate,MX,2026-06
+GST-0039,Sistemas Vanguardia #39,Platinum,Corporate,MX,2026-07
+GST-0040,Camila Ríos,Non_Member,Leisure,MX,2026-06
+GST-0041,Energía Vanguardia #41,Gold,Corporate,MX,2026-07
+GST-0042,Transporte Horizonte #42,Gold,Corporate,MX,2026-08
+GST-0043,Tecnología Sierra #43,Platinum,Corporate,MX,2026-07
+GST-0044,Financiera Sierra #44,Gold,Corporate,US,2026-07
+GST-0045,Logística Horizonte #45,Platinum,Corporate,MX,2026-07
+GST-0046,Diego Salazar,Silver,Leisure,US,2026-07
+GST-0047,Camila Paredes,Platinum,Leisure,US,2026-06
+GST-0048,Industrias Atlántico #48,Platinum,Corporate,CA,2026-07
+GST-0049,Alimentos Integral #49,Silver,Corporate,CO,2026-08
+GST-0050,Vanguardia Events 50,Gold,Group_Event,MX,2026-08
+GST-0051,Transporte Azteca #51,Platinum,Corporate,US,2026-06
+GST-0052,Energía Soluciones #52,Gold,Corporate,CA,2026-07
+GST-0053,Javier Mendoza,Non_Member,Leisure,MX,2026-06
+GST-0054,Carlos Mendoza,Non_Member,Leisure,MX,2026-06
+GST-0055,Continental Events 55,Gold,Group_Event,MX,2026-07
+GST-0056,Financiera Global #56,Silver,Corporate,ES,2026-06
+GST-0057,Diego Fuentes,Silver,Leisure,MX,2026-06
+GST-0058,Sistemas Global #58,Silver,Corporate,MX,2026-08
+GST-0059,Fernando Vargas,Silver,Leisure,CO,2026-07
+GST-0060,Andina Events 60,Platinum,Group_Event,MX,2026-08
+GST-0061,Servicios Integral #61,Gold,Corporate,MX,2026-06
+GST-0062,Logística del Norte #62,Silver,Corporate,US,2026-08
+GST-0063,Fernando Silva,Non_Member,Leisure,MX,2026-06
+GST-0064,Financiera Andina #64,Platinum,Corporate,MX,2026-07
+GST-0065,Alimentos Delta #65,Silver,Corporate,US,2026-06
+GST-0066,Transporte Continental #66,Gold,Corporate,US,2026-08
+GST-0067,Industrias Delta #67,Gold,Corporate,US,2026-08
+GST-0068,Miguel Silva,Silver,Leisure,MX,2026-07
+GST-0069,Sistemas Sierra #69,Gold,Corporate,CO,2026-07
+GST-0070,Constructora Atlántico #70,Platinum,Corporate,CO,2026-07
+GST-0071,Constructora Sierra #71,Gold,Corporate,US,2026-06
+GST-0072,Tecnología Vanguardia #72,Gold,Corporate,CA,2026-08
+GST-0073,Natalia Vargas,Silver,Leisure,MX,2026-07
+GST-0074,Continental Events 74,Non_Member,Group_Event,MX,2026-06
+GST-0075,Alimentos Horizonte #75,Platinum,Corporate,MX,2026-08
+GST-0076,Grupo Metropolitana #76,Platinum,Corporate,MX,2026-07
+GST-0077,Logística Azteca #77,Gold,Corporate,CA,2026-06
+GST-0078,Natalia Ibarra,Silver,Leisure,US,2026-06
+GST-0079,Financiera Continental #79,Silver,Corporate,CA,2026-08
+GST-0080,Tecnología Delta #80,Platinum,Corporate,MX,2026-08
+GST-0081,Andrea Vargas,Non_Member,Leisure,CO,2026-07
+GST-0082,Comercial Global #82,Non_Member,Corporate,CA,2026-08
+GST-0083,Azteca Events 83,Silver,Group_Event,MX,2026-06
+GST-0084,Elena Rojas,Platinum,Leisure,MX,2026-06
+GST-0085,Azteca Events 85,Non_Member,Group_Event,CA,2026-08
+GST-0086,Integral Events 86,Non_Member,Group_Event,MX,2026-06
+GST-0087,Vanguardia Events 87,Silver,Group_Event,CO,2026-07
+GST-0088,Valeria Aguilar,Non_Member,Leisure,MX,2026-08
+GST-0089,Logística del Norte #89,Silver,Corporate,MX,2026-06
+GST-0090,Andrea Delgado,Gold,Leisure,ES,2026-07
+GST-0091,Alejandro Ríos,Non_Member,Leisure,MX,2026-06
+GST-0092,Logística Sierra #92,Silver,Corporate,CA,2026-06
+GST-0093,Fernando Aguilar,Silver,Leisure,CO,2026-06
+GST-0094,Ricardo Mendoza,Non_Member,Leisure,MX,2026-08
+GST-0095,Ricardo Herrera,Gold,Leisure,CA,2026-06
+GST-0096,Ingeniería Andina #96,Non_Member,Corporate,US,2026-07
+GST-0097,Global Events 97,Platinum,Group_Event,MX,2026-06
+GST-0098,Daniel Ríos,Non_Member,Leisure,MX,2026-07
+GST-0099,Comercial Delta #99,Non_Member,Corporate,US,2026-08
+GST-0100,Natalia Rojas,Silver,Leisure,US,2026-08
+GST-0101,Tecnología Integral #101,Gold,Corporate,MX,2026-06
+GST-0102,Tecnología del Norte #102,Platinum,Corporate,CA,2026-06
+GST-0103,Industrias Soluciones #103,Gold,Corporate,MX,2026-06
+GST-0104,Farmacéutica Continental #104,Non_Member,Corporate,US,2026-06
+GST-0105,Daniel Ríos,Silver,Leisure,MX,2026-08
+GST-0106,Transporte Nexus #106,Platinum,Corporate,MX,2026-06
+GST-0107,Sierra Events 107,Platinum,Group_Event,MX,2026-08
+GST-0108,Elena Ortega,Silver,Leisure,MX,2026-06
+GST-0109,Tecnología del Norte #109,Gold,Corporate,MX,2026-08
+GST-0110,Sistemas Apex #110,Silver,Corporate,US,2026-06
+GST-0111,Roberto Campos,Silver,Leisure,MX,2026-08
+GST-0112,Alejandro Salazar,Non_Member,Leisure,MX,2026-06
+GST-0113,Sistemas Apex #113,Platinum,Corporate,ES,2026-08
+GST-0114,Pacífico Events 114,Non_Member,Group_Event,MX,2026-08
+GST-0115,Natalia Fuentes,Silver,Leisure,MX,2026-08
+GST-0116,Sofía Morales,Silver,Leisure,US,2026-06
+GST-0117,Constructora Apex #117,Gold,Corporate,MX,2026-06
+GST-0118,Vanguardia Events 118,Silver,Group_Event,US,2026-06
+GST-0119,Constructora Metropolitana #119,Gold,Corporate,MX,2026-06
+GST-0120,Diego Campos,Non_Member,Leisure,MX,2026-08

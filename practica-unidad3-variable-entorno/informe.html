@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Práctica Unidad 3 - Variable de entorno de Python en Windows</title>
+<style>
+  @page { size: Letter; margin: 18mm 16mm; }
+  body { font-family: "Segoe UI", Arial, sans-serif; color: #222; font-size: 11pt; line-height: 1.45; }
+  .portada { text-align: center; padding-top: 60mm; page-break-after: always; }
+  .portada h1 { font-size: 22pt; margin-bottom: 4mm; color: #1f4e79; }
+  .portada h2 { font-size: 14pt; font-weight: normal; color: #444; margin-top: 0; }
+  .datos { margin: 30mm auto 0; text-align: left; width: 120mm; font-size: 12pt; }
+  .datos p { margin: 4mm 0; border-bottom: 1px solid #999; padding-bottom: 1mm; }
+  h3 { color: #1f4e79; border-bottom: 2px solid #1f4e79; padding-bottom: 1mm; margin-top: 0; }
+  .paso { page-break-inside: avoid; margin-bottom: 9mm; }
+  .paso img { display: block; max-width: 100%; max-height: 105mm; margin: 3mm auto; border: 1px solid #bbb; box-shadow: 0 1px 4px rgba(0,0,0,.25); }
+  .pie { text-align: center; font-size: 9pt; color: #666; font-style: italic; }
+  code { background: #f1f1f1; padding: 0 3px; border-radius: 3px; font-size: 10pt; }
+  .salto { page-break-before: always; }
+  ul { margin-top: 1mm; }
+</style>
+</head>
+<body>
+
+<div class="portada">
+  <h1>Práctica de la Unidad 3</h1>
+  <h2>Configurar la variable de entorno de Python en Windows</h2>
+  <div class="datos">
+    <p><b>Estudiante:</b> </p>
+    <p><b>Matrícula:</b> </p>
+    <p><b>Asignatura:</b> </p>
+    <p><b>Fecha:</b> 22 de diciembre de 2026</p>
+  </div>
+</div>
+
+<h3>Objetivo</h3>
+<p>Agregar la carpeta de instalación de Python (y su subcarpeta <code>Scripts</code>) a la variable de entorno
+<code>Path</code> de Windows, para poder ejecutar <code>python</code> y <code>pip</code> desde cualquier carpeta del
+Símbolo del sistema.</p>
+<p><b>Equipo:</b> Windows 11 &middot; Python 3.14.7 instalado en
+<code>C:\Users\kiriz\AppData\Local\Python\pythoncore-3.14-64</code></p>
+
+<div class="paso">
+  <h3>Paso 1 &mdash; Comprobación inicial (antes de configurar)</h3>
+  <p>Al escribir <code>python --version</code> en el Símbolo del sistema, Windows no encuentra Python: el comando
+  apunta al acceso directo de la Microsoft Store (<code>WindowsApps\python.exe</code>) en lugar del Python instalado.</p>
+  <img src="capturas/01_antes_python_no_encontrado.png">
+  <p class="pie">Figura 1. Python no se reconoce antes de configurar la variable de entorno.</p>
+</div>
+
+<div class="paso">
+  <h3>Paso 2 &mdash; Abrir Propiedades del sistema</h3>
+  <p>Se abre <i>Panel de control &rarr; Sistema &rarr; Configuración avanzada del sistema</i> (o se busca
+  &laquo;variables de entorno&raquo; en el menú Inicio). En la pestaña <b>Opciones avanzadas</b> se pulsa el botón
+  <b>Variables de entorno...</b></p>
+  <img src="capturas/02_propiedades_del_sistema.png">
+  <p class="pie">Figura 2. Ventana Propiedades del sistema, pestaña Opciones avanzadas.</p>
+</div>
+
+<div class="paso">
+  <h3>Paso 3 &mdash; Seleccionar la variable Path</h3>
+  <p>En la sección <b>Variables de usuario</b> se selecciona la variable <b>Path</b> y se pulsa <b>Editar...</b></p>
+  <img src="capturas/03_variables_de_entorno.png">
+  <p class="pie">Figura 3. Ventana Variables de entorno con la variable Path seleccionada.</p>
+</div>
+
+<div class="paso">
+  <h3>Paso 4 &mdash; Agregar las rutas de Python</h3>
+  <p>Con el botón <b>Nuevo</b> se agregan las dos rutas siguientes y con <b>Subir</b> se colocan al inicio de la lista,
+  para que tengan prioridad sobre el acceso directo de la Microsoft Store. Luego se pulsa <b>Aceptar</b> en todas
+  las ventanas.</p>
+  <ul>
+    <li><code>C:\Users\kiriz\AppData\Local\Python\pythoncore-3.14-64</code></li>
+    <li><code>C:\Users\kiriz\AppData\Local\Python\pythoncore-3.14-64\Scripts</code></li>
+  </ul>
+  <img src="capturas/04_editar_path.png">
+  <p class="pie">Figura 4. Las rutas de Python aparecen al inicio de la variable Path.</p>
+</div>
+
+<div class="paso">
+  <h3>Paso 5 &mdash; Verificación (después de configurar)</h3>
+  <p>En una ventana nueva del Símbolo del sistema, ahora <code>python --version</code> muestra la versión instalada,
+  <code>where python</code> muestra primero la ruta agregada y <code>pip</code> también funciona.</p>
+  <img src="capturas/05_despues_python_version.png">
+  <p class="pie">Figura 5. Python y pip reconocidos desde la variable Path.</p>
+</div>
+
+<div class="paso">
+  <h3>Paso 6 &mdash; Ejecución de un programa en Python</h3>
+  <p>Se ejecuta el programa <code>hola_mundo.py</code> con el comando <code>python</code> y una instrucción directa
+  con <code>python -c</code>, comprobando que la configuración funciona.</p>
+  <img src="capturas/06_ejecucion_programa.png">
+  <p class="pie">Figura 6. Ejecución del programa hola_mundo.py.</p>
+</div>
+
+<div class="paso">
+  <h3>Conclusión</h3>
+  <p>Al agregar la carpeta de instalación de Python y su carpeta <code>Scripts</code> a la variable <code>Path</code>,
+  Windows puede ubicar <code>python.exe</code> y <code>pip.exe</code> desde cualquier carpeta. Es importante que
+  estas rutas queden por encima de <code>WindowsApps</code>, porque de lo contrario Windows abre el acceso directo de
+  la Microsoft Store en lugar del Python instalado.</p>
+</div>
+
+</body>
+</html>

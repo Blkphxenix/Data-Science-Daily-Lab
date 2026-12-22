@@ -32,7 +32,7 @@ Cuaderno de práctica técnica desarrollado por **Julián E. De La Cruz (`@Blkph
 
 ---
 
-## Catálogo de Prácticas (9 Casos Completados)
+## Catálogo de Prácticas (10 Casos Completados)
 
 | # | Fecha | Caso Práctico | Área | Herramientas | Qué se practicó y resultado verificado |
 | :-: | :---: | :--- | :---: | :--- | :--- |
@@ -45,6 +45,7 @@ Cuaderno de práctica técnica desarrollado por **Julián E. De La Cruz (`@Blkph
 | **07** | `2026-12-19` | [EdTech Cohort Completion & Early Engagement EDA](./projects/2026-12-19-edtech-cohort-completion-eda/) | `EDA` | `Python` · `Pandas` | Comparación de cohortes trimestrales y modalidad de estudio (`n=720`): impacto de la activación en los primeros 14 días (`>=4` sesiones) sobre graduación y reembolsos. |
 | **08** | `2026-12-20` | [Smart-Grid Commercial Energy Metering & Tariff Billing ETL](./projects/2026-12-20-smart-grid-metering-etl-quality/) | `ETL` | `Python` · `Pandas` | Limpieza de lecturas AMI (`840` registros): extracción de unidades en texto (`kWh`/`$`), filtro de `40` reintentos duplicados e imputación de factor de potencia por segmento. |
 | **09** | `2026-12-21` | [Active Directory, VPN & Bastion Auth Log Anomaly Audit](./projects/2026-12-21-ad-vpn-auth-log-anomaly-audit/) | `IT` | `PowerShell` · `Python` | Diagnóstico de logs de autenticación (`760` eventos): detección de *legacy MFA bypass*, ráfagas de fuerza bruta, viaje imposible (`>850 km/h`) y tiempos de respuesta SLA. |
+| **10** | `2026-12-22` | [Hospitality Revenue Management, Channel Net Yield & Guest RFM Analytics](./projects/2026-12-22-hospitality-revpar-channel-rfm-sql/) | `SQL` | `SQL` · `Python` | Esquema relacional de 4 tablas (`720` reservas): segmentación RFM con `NTILE(4)`, tendencia mensual con `LAG()` y Pareto de fuga por comisiones y cancelaciones OTA (`76.06%` de la pérdida). |
 
 ---
 
