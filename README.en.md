@@ -4,47 +4,60 @@
 
 ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat)
 ![PowerShell](https://img.shields.io/badge/powershell-5.1%2B-5391FE?style=flat)
+![SQL](https://img.shields.io/badge/SQL-SQLite%20%7C%20T--SQL-336791?style=flat)
 ![License](https://img.shields.io/badge/license-MIT-E60012?style=flat)
-![Focus](https://img.shields.io/badge/focus-EDA%20%7C%20ETL%20%7C%20IT%20%7C%20SQL%20%7C%20ML%20%7C%20BI-181717?style=flat)
 
-Continuous repository of practical **Data Science, IT Operations, Analytical SQL, ETL, and Business Intelligence** case studies developed by **Julián E. De La Cruz (`@Blkphxenix`)**.
+Hands-on technical practice notebook built by **Julián E. De La Cruz (`@Blkphxenix`)** while studying **Data Analytics & Data Science at ITLA**.
 
-Projects rotate systematically across six technical tracks:
-
-1. **Exploratory Data Analysis (EDA)** — Statistical distributions, cohort retention, and correlation diagnostics (`Python`, `Pandas`, `Seaborn`).
-2. **Automated ETL & Data Quality** — Programmatic data sanitization, schema validation, and anomaly quarantine on transactional feeds.
-3. **IT Operations, Infrastructure & Systems** — SysAdmin automation (`PowerShell`, `Python`), server and network telemetry, security/auth log auditing, and ITSM metrics (`SLA`, `MTTR`, incident management).
-4. **Relational SQL Analytics** — Normalized relational schemas, `CTEs`, *Window Functions*, RFM segmentation, and operational KPIs.
-5. **Applied Machine Learning** — Classification, regression, clustering, and threshold calibration tied to business economics.
-6. **Business Intelligence & Star Schema** — Dimensional *Star Schema* modeling and `DAX` KPI engineering.
+> **Methodology & Data Transparency Note:** This repository is a **structured practice lab**, not a collection of corporate client engagements. Each folder uses a controlled, seed-reproducible synthetic dataset (`545–840` rows) designed to test specific dirty-data and modeling scenarios (retry duplicates, mixed date strings, decimal-shift outliers, foreign-key integrity, and class imbalance). Every figure in the READMEs comes directly from running the validation script inside each folder (`python <script>.py`).
+> - For an exploratory analysis on a **real public dataset (30,763 records)**: [`Anime-Data-Analysis`](https://github.com/Blkphxenix/Anime-Data-Analysis).
+> - For an **open-source Python library with `pytest` and GitHub Actions CI**: [`xlclean`](https://github.com/Blkphxenix/xlclean).
+> - For **native Power BI Desktop (`.pbix`) workbooks and screenshots**: [`PowerBI-SQL-Analytics-Lab`](https://github.com/Blkphxenix/PowerBI-SQL-Analytics-Lab).
 
 ---
 
-## Project Catalog
+## How Each Analysis Was Built & Real Pitfalls Solved
 
-| # | Date | Case Study | Track | Stack | Key Quantitative Finding |
-| :-: | :---: | :--- | :--- | :--- | :--- |
-| **01** | `2026-12-14` | [B2B SaaS Customer Churn & Revenue Retention EDA](./projects/2026-12-14-saas-customer-churn-eda/README.en.md) | `EDA` | `Python` · `Pandas` | Monthly billing exhibits **36.64%** churn (**2.97×** annual); crossing **45%** feature adoption cuts churn from **57.69%** to **22.65%**. |
-| **02** | `2026-12-15` | [E-Commerce Order & Payment Reconciliation ETL](./projects/2026-12-15-ecommerce-orders-etl-quality/README.en.md) | `ETL` | `Python` · `Pandas` | Out of **780** raw rows, removed **30** duplicates and quarantined **114** anomalies; isolating **14** outliers prevented **$210,121.56** in phantom revenue (`$184,392.23` reconciled net). |
-| **03** | `2026-12-16` | [Hybrid Server Fleet Telemetry & ITSM SLA Diagnostics](./projects/2026-12-16-hybrid-server-telemetry-itsm-sla/README.en.md) | `IT` | `PowerShell` · `Python` | `Outdated_Critical` nodes suffer a **78.52%** SLA breach rate (**17.72×** vs. `Compliant`); `onprem-dc2` averages **92.59 ms** latency and **52.13%** SLA breaches. |
-| **04** | `2026-12-17` | [B2B Wholesale Supply Chain Inventory & Account RFM Analytics](./projects/2026-12-17-b2b-supply-chain-rfm-inventory-sql/README.en.md) | `SQL` | `SQL` · `Python` | `Champions` + `Loyal` (`48.75%`) drive **80.75%** (`$1,710,158.00`) of net revenue; `WH-SUR` accounts for **42.40%** (`$68,350.00`) of lost revenue and a **34.31%** stockout rate. |
-| **05** | `2026-12-17` | [FinTech Credit Default Risk Scoring & Threshold Optimization ML](./projects/2026-12-17-fintech-credit-default-risk-ml/README.en.md) | `ML` | `Python` · `Scikit-Learn` · `PowerShell` | Logistic Regression reaches **0.8589** `ROC-AUC` (`0.7682` `PR-AUC`); calibrating threshold to **t=0.25** lifts *Recall* to **81.58%** and cuts credit loss by **40.11%** (`$158,665` → `$95,030`), maximizing net profit at **$174,904.00**. |
-| **06** | `2026-12-18` | [Healthcare Outpatient Revenue Cycle & Payer Mix Star Schema BI](./projects/2026-12-18-healthcare-rcm-star-schema-bi/README.en.md) | `BI` | `Star Schema` · `DAX` · `SQL` · `Python` | **74.51%** *Net Collection Rate* (`$101,181.22` denial leakage); `FAC-03` drives **`44.76%`** of leakage (`51.91%` NCR, `-$12,754.39` operating margin) while `Missing_Prior_Auth` explains **`49.29%`** (`$49,868.91`) of denied dollars. |
-| **07** | `2026-12-19` | [EdTech Cohort Completion & Early Engagement EDA](./projects/2026-12-19-edtech-cohort-completion-eda/README.en.md) | `EDA` | `Python` · `Pandas` | **`50.00%`** completion (`360/720`) and **`$50,292.00`** in refunds (`10.20%` of gross tuition); reaching **`>=4`** sessions in 14 days boosts graduation **5.34×** (`69.87%` vs `13.10%`), while `<4` sessions drive **`73.08%`** of refund volume. |
-| **08** | `2026-12-20` | [Smart-Grid Commercial Energy Metering & Tariff Billing ETL](./projects/2026-12-20-smart-grid-metering-etl-quality/README.en.md) | `ETL` | `Python` · `Pandas` | Out of **840** raw readings, purged **40** retry duplicates and quarantined **141** anomalies (**`659`** in *Silver*, `82.38%` retention); isolating **16** outliers (`>9,421.66 kWh`) prevented **`$137,143.87`** in phantom billing (**`$194,915.91`** reconciled net). |
-| **09** | `2026-12-21` | [Active Directory, VPN & Bastion Auth Log Anomaly Audit](./projects/2026-12-21-ad-vpn-auth-log-anomaly-audit/README.en.md) | `IT` | `PowerShell` · `Python` | Across **760** SIEM events, **`Bypassed_Legacy`** elevates compromise rate **19.75×** (`30.61%` vs `1.55%` `Verified`); `Cloud_Hosting` + `Anonymizer_VPN` (`22.50%`) concentrate **`91.58%`** of compromises, and `Privileged_Admin` breaches its `15 min` SLA **`54.66%`** of the time. |
+1. **Decimal-shift outliers skewing averages before imputation (`Cases 02 & 08 — ETL`):** When parsing raw order and smart-meter feeds containing mixed unit strings (`$`, `kWh`, commas) and inconsistent dates (`DD/MM/YYYY` vs `YYYY-MM-DD`), computing raw averages inflated gross totals by over `90%`. I fixed this by deduplicating primary keys first, routing malformed rows and `> 3× IQR` spikes into an auditable `quarantine_*.csv` file, and imputing missing values with country/segment medians strictly on clean *Silver* rows.
+2. **Why the default `0.50` probability cutoff lost money (`Case 05 — ML`):** In `Scikit-Learn`, slicing `predict_proba()` at `0.50` looked reasonable on accuracy/precision, but approved high-principal defaults where `65%` principal loss outweighed `14%` interest margin. Sweeping thresholds against dollar P&L moved the cutoff to `t = 0.25` and cut test-set credit losses by `40%`.
+3. **Fixed-overhead fan-out on `1:*` joins (`Cases 04 & 06 — SQL / BI`):** Joining monthly clinic/warehouse fixed costs directly onto transaction-grain rows duplicated fixed overhead on every transaction. I solved this by pre-aggregating at the facility/month grain inside SQL `CTEs` and asserting `0` orphan keys before running `NTILE(4)` RFM and `LAG()` MoM window queries.
 
 ---
 
-## Local Setup
+## Sample Visual Outputs
+
+![Bronze-to-Silver ETL Funnel and Quarantine Causes](./projects/2026-12-15-ecommerce-orders-etl-quality/plots/01_etl_funnel_and_quarantine_reasons.png)
+
+![ROC Curves and Credit Threshold Profit Optimization](./projects/2026-12-17-fintech-credit-default-risk-ml/plots/01_roc_curves_and_threshold_profit.png)
+
+---
+
+## Practice Catalog (9 Completed Exercises)
+
+| # | Date | Practice Case | Track | Tools | What Was Practiced & Verified Takeaway |
+| :-: | :---: | :--- | :---: | :--- | :--- |
+| **01** | `2026-12-14` | [B2B SaaS Customer Churn & Revenue Retention EDA](./projects/2026-12-14-saas-customer-churn-eda/README.en.md) | `EDA` | `Python` · `Pandas` | Cohort & billing-cycle churn analysis (`n=600`): month-to-month plans churn at nearly `3×` annual plans (`36.6%` vs `12.3%`), while `>=45%` product adoption cuts churn to `22.7%`. |
+| **02** | `2026-12-15` | [E-Commerce Order & Payment Reconciliation ETL](./projects/2026-12-15-ecommerce-orders-etl-quality/README.en.md) | `ETL` | `Python` · `Pandas` | *Bronze → Silver* sanitization (`780` raw rows): stripped `30` duplicates, normalized ISO dates/country codes, and quarantined `114` broken or `3× IQR` outlier records. |
+| **03** | `2026-12-16` | [Hybrid Server Fleet Telemetry & ITSM SLA Diagnostics](./projects/2026-12-16-hybrid-server-telemetry-itsm-sla/README.en.md) | `IT` | `PowerShell` · `Python` | ITSM incident & network latency audit (`650` events across `16` hosts): isolated SLA breaches driven by unpatched nodes (`78.5%` breach rate) and WAN packet loss in `onprem-dc2`. |
+| **04** | `2026-12-17` | [B2B Wholesale Supply Chain Inventory & Account RFM Analytics](./projects/2026-12-17-b2b-supply-chain-rfm-inventory-sql/README.en.md) | `SQL` | `SQL` · `Python` | 4-table relational model (`545` orders): customer RFM scoring via `NTILE(4)`, cumulative SKU ABC Pareto via `SUM() OVER`, and monthly trends via `LAG()`. |
+| **05** | `2026-12-17` | [FinTech Credit Default Risk Scoring & Threshold Optimization ML](./projects/2026-12-17-fintech-credit-default-risk-ml/README.en.md) | `ML` | `Scikit-Learn` · `PowerShell` | Benchmarked `LogisticRegression` (`0.859 ROC-AUC`) against tree models (`n=800`) and calibrated the probability cutoff (`t=0.25`) against dollar credit loss vs interest margin. |
+| **06** | `2026-12-18` | [Healthcare Outpatient Revenue Cycle & Payer Mix Star Schema BI](./projects/2026-12-18-healthcare-rcm-star-schema-bi/README.en.md) | `BI` | `Star Schema` · `DAX` · `SQL` | 5-table Star Schema (`760` outpatient claims) and DAX KPI definitions auditing Net Collection Rate (`74.5%`) and missing prior-authorization denials. |
+| **07** | `2026-12-19` | [EdTech Cohort Completion & Early Engagement EDA](./projects/2026-12-19-edtech-cohort-completion-eda/README.en.md) | `EDA` | `Python` · `Pandas` | Quarterly cohort & study-modality breakdown (`n=720`): measured how 14-day onboarding activity (`>=4` sessions) impacts course completion and tuition refunds. |
+| **08** | `2026-12-20` | [Smart-Grid Commercial Energy Metering & Tariff Billing ETL](./projects/2026-12-20-smart-grid-metering-etl-quality/README.en.md) | `ETL` | `Python` · `Pandas` | AMI meter reading cleanup (`840` rows): parsed embedded unit strings (`kWh`/`$`), dropped `40` gateway retries, and imputed missing power-factor values by tier median. |
+| **09** | `2026-12-21` | [Active Directory, VPN & Bastion Auth Log Anomaly Audit](./projects/2026-12-21-ad-vpn-auth-log-anomaly-audit/README.en.md) | `IT` | `PowerShell` · `Python` | Authentication log audit (`760` events): flagged legacy MFA bypasses, brute-force bursts, impossible-travel logins (`>850 km/h`), and privileged SLA delays. |
+
+---
+
+## Local Execution
 
 ```bash
 git clone https://github.com/Blkphxenix/Data-Science-Daily-Lab.git
 cd Data-Science-Daily-Lab
 pip install -r requirements.txt
-```
 
-Every case study under [`projects/`](./projects/) is self-contained and includes reproducible datasets, validation scripts, and diagnostic plots.
+# Example: run and regenerate verified metrics & plots for Case 02 (ETL)
+python projects/2026-12-15-ecommerce-orders-etl-quality/etl_quality_pipeline.py
+```
 
 ---
 
