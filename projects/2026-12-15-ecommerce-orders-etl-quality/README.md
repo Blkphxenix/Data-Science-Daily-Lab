@@ -4,7 +4,9 @@
 
 ![Track](https://img.shields.io/badge/track-ETL%20%26%20Data%20Quality-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/python-Pandas-3776AB?style=flat)
-![Sample](https://img.shields.io/badge/sample-780%20raw%20orders-181717?style=flat)
+![Sample](https://img.shields.io/badge/sample-780%20synthetic%20raw%20orders-181717?style=flat)
+
+> **Datos y Metodología:** Este ejercicio utiliza un dataset sintético con defectos inyectados de forma controlada (duplicados, fechas mixtas, errores de escala) para practicar limpieza ETL *Bronze → Silver* en Python/Pandas. Las cifras corresponden al escenario simulado y no a transacciones reales de comercio electrónico.
 
 ## Contexto del Problema
 
@@ -12,7 +14,7 @@ Las integraciones multicanal de comercio electrónico (`Web`, `Mobile App`, `Mar
 
 ---
 
-## Resultados Cuantitativos (Antes vs. Después del ETL)
+## Resultados Cuantitativos (Escenario ETL Simulado)
 
 | Dimensión de Calidad / Métrica | Antes (Raw Bronze) | Después (Clean Silver) | Impacto / Regla Aplicada |
 | :--- | :---: | :---: | :--- |
@@ -47,4 +49,21 @@ Las integraciones multicanal de comercio electrónico (`Web`, `Mobile App`, `Mar
 
 ```bash
 python etl_quality_pipeline.py
+```
+
+**Salida Verificada del Script:**
+
+```text
+=== ETL & DATA QUALITY AUDIT ===
+  raw_rows: 780
+  duplicates_removed: 30
+  unique_orders_evaluated: 750
+  silver_clean_rows: 636
+  quarantined_rows: 114
+  tukey_3x_iqr_upper_fence_usd: 1031.90
+
+=== SILVER FINANCIAL RECONCILIATION ===
+  gross_revenue_usd: 194,982.71
+  discount_total_usd: 10,590.48
+  net_revenue_usd: 184,392.23
 ```

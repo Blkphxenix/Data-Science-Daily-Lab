@@ -5,7 +5,9 @@
 ![Track](https://img.shields.io/badge/track-Applied%20ML-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/python-Scikit--Learn-3776AB?style=flat)
 ![Audit](https://img.shields.io/badge/powershell-5.1%2B-5391FE?style=flat)
-![Sample](https://img.shields.io/badge/sample-800%20applications-181717?style=flat)
+![Sample](https://img.shields.io/badge/sample-800%20simulated%20applications-181717?style=flat)
+
+> **Data & Methodology:** This case study uses a synthetically generated loan-application dataset designed to simulate asymmetric credit risk (`65% LGD` vs `14% NIM`) and practice `Scikit-Learn` classification and threshold optimization. Reported losses and profit figures reflect the simulated scenario and are not actual lending institution records.
 
 ## Problem Context
 
@@ -13,7 +15,7 @@ In digital consumer and SMB lending, approving loan applications via static heur
 
 ---
 
-## Quantitative Results
+## Quantitative Results (Simulated Scenario)
 
 ### 1. Portfolio Risk Profile (`n = 800`)
 
@@ -44,7 +46,7 @@ On the deterministic **80/20** split (`Train n = 640`, `29.53%` defaults; `Test 
 | **Logistic `t = 0.25` (Economic Optimum)** | `31 / 26 / 96 / 7` | `54.39%` | **`81.58%`** | `0.6526` | **`$95,030.00`** | **`$174,904.00`** |
 | **Logistic `t = 0.20` (Conservative)** | `32 / 38 / 84 / 6` | `45.71%` | `84.21%` | `0.5926` | `$83,265.00` | `$158,291.00` |
 
-- Calibrating the decision cutoff to **`t = 0.25`** lifts *Recall* from **`63.16%` to `81.58%`**, reduces realized credit losses from `$158,665.00` to **`$95,030.00`** (**`-40.11%`** vs. `t = 0.50` and **`-75.94%`** vs. approve-all), and expands net profit by **`+$31,057.00`** over `t = 0.50` (**`+$237,759.00`** vs. unfiltered baseline).
+- On the simulated test portfolio, calibrating the classification threshold to **`t = 0.25`** lifts *Recall* from **`63.16%` to `81.58%`** and **simulates a `40.11%` reduction in modeled credit loss** (`$158,665.00` → **`$95,030.00`** vs. `t = 0.50`), expanding simulated net profit by **`+$31,057.00`**.
 
 ### 3. Standardized Feature Drivers
 
@@ -86,4 +88,13 @@ python credit_risk_ml_pipeline.py
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\credit_risk_audit.ps1
+```
+
+**Verified Script Console Output:**
+
+```text
+=== LOGISTIC REGRESSION THRESHOLD ECONOMICS ===
+ threshold  tp  fp  tn  fn  precision  recall  f1_score  credit_loss_usd  net_profit_usd
+      0.50  24  12 110  14     0.6667  0.6316    0.6486         158665.0        143847.0
+      0.25  31  26  96   7     0.5439  0.8158    0.6526          95030.0        174904.0
 ```

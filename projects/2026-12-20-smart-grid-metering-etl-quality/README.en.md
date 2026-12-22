@@ -4,7 +4,9 @@
 
 ![Track](https://img.shields.io/badge/track-ETL%20%26%20Data%20Quality-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/python-Pandas-3776AB?style=flat)
-![Sample](https://img.shields.io/badge/sample-840%20raw%20readings-181717?style=flat)
+![Sample](https://img.shields.io/badge/sample-840%20synthetic%20readings-181717?style=flat)
+
+> **Data & Methodology:** This case study uses synthetically generated AMI smart-meter readings seeded with dirty-data edge cases (gateway retries, unit strings, multiplier spikes) to practice *Bronze → Silver* ETL sanitization in Python/Pandas. Figures reflect the simulated dataset and are not actual utility billing records.
 
 ## Problem Context
 
@@ -12,7 +14,7 @@ Smart-grid *Advanced Metering Infrastructure* (AMI) gateways continuously stream
 
 ---
 
-## Quantitative Results (Before vs. After ETL)
+## Quantitative Results (Simulated ETL Scenario)
 
 | Quality Dimension / Metric | Before (Raw Bronze) | After (Clean Silver) | Impact / Applied Rule |
 | :--- | :---: | :---: | :--- |
@@ -48,4 +50,16 @@ Smart-grid *Advanced Metering Infrastructure* (AMI) gateways continuously stream
 
 ```bash
 python etl_smart_grid_pipeline.py
+```
+
+**Verified Script Console Output:**
+
+```text
+=== SMART-GRID ETL & DATA QUALITY AUDIT ===
+  raw_rows: 840
+  duplicates_removed: 40
+  silver_clean_rows: 659
+  quarantined_rows: 141
+  tukey_3x_iqr_kwh_upper_fence: 9421.66
+  silver_net_usd: 194,915.91
 ```

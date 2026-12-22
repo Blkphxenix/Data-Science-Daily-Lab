@@ -4,7 +4,9 @@
 
 ![Track](https://img.shields.io/badge/track-EDA-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/python-Pandas-3776AB?style=flat)
-![Sample](https://img.shields.io/badge/sample-720%20learners-181717?style=flat)
+![Sample](https://img.shields.io/badge/sample-720%20simulated%20learners-181717?style=flat)
+
+> **Datos y Metodología:** Este ejercicio utiliza un dataset sintético de cohortes EdTech para simular patrones de activación temprana, finalización y reembolsos en Python/Pandas. Los resultados corresponden al escenario simulado y no a registros reales de estudiantes.
 
 ## Contexto del Problema
 
@@ -12,7 +14,7 @@ En plataformas EdTech basadas en cohortes, medir únicamente la tasa global de f
 
 ---
 
-## Resultados Cuantitativos
+## Resultados Cuantitativos (Escenario Simulado)
 
 | Dimensión / Segmento | Muestra (`n`) | Tasa de Finalización | Tasa de Reembolso (`USD`) | Lectura Analítica |
 | :--- | :---: | :---: | :---: | :--- |
@@ -47,4 +49,17 @@ En plataformas EdTech basadas en cohortes, medir únicamente la tasa global de f
 
 ```bash
 python edtech_cohort_eda.py
+```
+
+**Salida Verificada del Script:**
+
+```text
+=== EXECUTIVE KPI SUMMARY ===
+  total_learners: 720
+  completed_learners: 360
+  completion_rate_pct: 50.0
+  refund_requests: 92
+  refund_rate_pct: 12.78
+  gross_tuition_usd: 493030.0
+  refund_exposure_usd: 50292.0
 ```

@@ -4,7 +4,9 @@
 
 ![Track](https://img.shields.io/badge/track-Relational%20SQL%20Analytics-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/SQL%20%7C%20CTEs%20%26%20Window%20Functions-336791?style=flat)
-![Sample](https://img.shields.io/badge/sample-720%20bookings%20%7C%20120%20guests%20%7C%205%20properties-181717?style=flat)
+![Sample](https://img.shields.io/badge/sample-720%20simulated%20bookings%20%7C%205%20properties-181717?style=flat)
+
+> **Data & Methodology:** This case study uses a synthetically generated 4-table relational schema designed to simulate multi-channel hotel bookings and practice analytical SQL (`CTEs`, `NTILE(4)`, `LAG()`, `SUM() OVER`). Figures reflect the simulated scenario and are not actual hotel chain records.
 
 ## Problem Context
 
@@ -25,7 +27,7 @@ dim_guests (120)   ──┘
 
 ---
 
-## Quantitative Results
+## Quantitative Results (Simulated Scenario)
 
 ### 1. Portfolio KPIs & Guest RFM Segmentation (`NTILE(4)`)
 
@@ -101,4 +103,19 @@ Across **720 reservations** (**$450,264.94** gross booked demand), **578 stays**
 
 ```bash
 python run_sql_analytics.py
+```
+
+**Verified Script Console Output:**
+
+```json
+{
+  "total_bookings": 720,
+  "completed_stays": 578,
+  "cancellation_rate_pct": 19.72,
+  "booked_gross_revenue": 450264.94,
+  "commission_cost": 36865.35,
+  "net_revenue": 363997.17,
+  "total_leakage_usd": 140750.99,
+  "net_capture_vs_booked_pct": 80.84
+}
 ```

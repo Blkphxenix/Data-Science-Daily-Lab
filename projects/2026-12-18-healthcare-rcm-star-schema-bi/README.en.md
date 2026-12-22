@@ -5,7 +5,9 @@
 ![Track](https://img.shields.io/badge/track-Business%20Intelligence-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/Star%20Schema%20%7C%20DAX%20%7C%20SQL-336791?style=flat)
 ![Audit](https://img.shields.io/badge/powershell-5.1%2B-5391FE?style=flat)
-![Sample](https://img.shields.io/badge/sample-760%20encounters%20%7C%204%20dimensions-181717?style=flat)
+![Sample](https://img.shields.io/badge/sample-760%20simulated%20encounters%20%7C%204%20dimensions-181717?style=flat)
+
+> **Data & Methodology:** This case study uses a synthetically generated 5-table Star Schema designed to simulate outpatient Revenue Cycle Management and practice dimensional SQL and DAX KPI engineering. Figures reflect the simulated dataset and are not actual clinical or insurer records.
 
 ## Problem Context
 
@@ -31,7 +33,7 @@ dim_payer (6 payers)         ──┘
 
 ---
 
-## Quantitative Results
+## Quantitative Results (Simulated Scenario)
 
 ### 1. Executive Network Summary (`n = 760` encounters)
 
@@ -106,4 +108,12 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\bi_star_schema_builder.ps1
 
 ```bash
 python run_bi_star_schema.py
+```
+
+**Verified Script Console Output:**
+
+```text
+Star Schema BI validation passed: {'duplicate_encounter_ids': 0, 'orphan_date_keys': 0, 'orphan_facility_ids': 0, 'orphan_service_ids': 0, 'orphan_payer_ids': 0}
+Global Net Collection Rate %: 74.51
+Total Denial Leakage $: 101181.22
 ```

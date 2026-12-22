@@ -5,7 +5,9 @@
 ![Track](https://img.shields.io/badge/track-Business%20Intelligence-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/Star%20Schema%20%7C%20DAX%20%7C%20SQL-336791?style=flat)
 ![Audit](https://img.shields.io/badge/powershell-5.1%2B-5391FE?style=flat)
-![Sample](https://img.shields.io/badge/sample-760%20encounters%20%7C%204%20dimensions-181717?style=flat)
+![Sample](https://img.shields.io/badge/sample-760%20simulated%20encounters%20%7C%204%20dimensions-181717?style=flat)
+
+> **Datos y Metodología:** Este ejercicio utiliza un modelo dimensional sintético de 5 tablas para simular facturación clínica ambulatoria (*Revenue Cycle Management*) y practicar diseño Star Schema, SQL y medidas DAX. Los montos y tasas reportados pertenecen al escenario simulado y no a registros hospitalarios reales.
 
 ## Contexto del Problema
 
@@ -31,7 +33,7 @@ dim_payer (6 aseguradoras)   ──┘
 
 ---
 
-## Resultados Cuantitativos
+## Resultados Cuantitativos (Escenario Simulado)
 
 ### 1. Resumen Ejecutivo del Modelo (`n = 760` encuentros)
 
@@ -106,4 +108,12 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\bi_star_schema_builder.ps1
 
 ```bash
 python run_bi_star_schema.py
+```
+
+**Salida Verificada del Script:**
+
+```text
+Star Schema BI validation passed: {'duplicate_encounter_ids': 0, 'orphan_date_keys': 0, 'orphan_facility_ids': 0, 'orphan_service_ids': 0, 'orphan_payer_ids': 0}
+Global Net Collection Rate %: 74.51
+Total Denial Leakage $: 101181.22
 ```

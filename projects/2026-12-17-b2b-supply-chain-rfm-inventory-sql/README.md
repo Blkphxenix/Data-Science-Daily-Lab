@@ -4,7 +4,9 @@
 
 ![Track](https://img.shields.io/badge/track-Relational%20SQL%20Analytics-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/SQL%20%7C%20CTEs%20%26%20Window%20Functions-336791?style=flat)
-![Sample](https://img.shields.io/badge/sample-545%20orders%20%7C%2080%20accounts%20%7C%2020%20SKUs-181717?style=flat)
+![Sample](https://img.shields.io/badge/sample-545%20simulated%20orders%20%7C%2080%20accounts-181717?style=flat)
+
+> **Datos y Metodología:** Este ejercicio utiliza un esquema relacional sintético de 4 tablas para simular operaciones mayoristas multi-almacén y practicar consultas SQL con `CTEs`, `NTILE(4)`, `LAG()` y `SUM() OVER`. Los resultados pertenecen al escenario simulado y no a registros reales de una empresa distribuidora.
 
 ## Contexto del Problema
 
@@ -25,7 +27,7 @@ dim_accounts (80)  ──┘
 
 ---
 
-## Resultados Cuantitativos
+## Resultados Cuantitativos (Escenario Simulado)
 
 ### 1. KPIs Globales y Segmentación RFM (`NTILE(4)`)
 
@@ -101,4 +103,20 @@ En la clasificación ABC acumulada sobre los `20` SKUs, **`10` SKUs Clase A** ap
 
 ```bash
 python run_sql_analytics.py
+```
+
+**Salida Verificada del Script:**
+
+```json
+{
+  "total_orders": 545,
+  "total_accounts": 80,
+  "gross_revenue": 2278904.0,
+  "net_revenue": 2117701.0,
+  "lost_revenue": 161203.0,
+  "gross_margin_pct": 40.59,
+  "fill_rate_pct": 94.05,
+  "stockout_rate_pct": 15.05,
+  "otif_rate_pct": 75.78
+}
 ```

@@ -4,7 +4,9 @@
 
 ![Track](https://img.shields.io/badge/track-IT%20Operations%20%26%20Systems-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/PowerShell%205.1%20%7C%20Python-3776AB?style=flat)
-![Sample](https://img.shields.io/badge/sample-650%20incidents%20%7C%2016%20hosts-181717?style=flat)
+![Sample](https://img.shields.io/badge/sample-650%20simulated%20incidents%20%7C%2016%20hosts-181717?style=flat)
+
+> **Data & Methodology:** This case study uses synthetically generated server telemetry and ITSM incident logs to simulate a hybrid infrastructure environment for practicing PowerShell and Python diagnostics. Metrics reflect the simulated scenario and are not actual enterprise logs.
 
 ## Problem Context
 
@@ -12,7 +14,7 @@ Across hybrid server fleets spanning public cloud regions (`us-east-1`, `eu-west
 
 ---
 
-## Quantitative Results
+## Quantitative Results (Simulated Scenario)
 
 ### 1. Fleet SLA Compliance & Patch Posture Impact (`patch_status`)
 
@@ -76,4 +78,10 @@ powershell -ExecutionPolicy Bypass -File .\audit_infrastructure.ps1
 
 ```bash
 python infra_diagnostics.py
+```
+
+**Verified Script Console Output:**
+
+```text
+Events: 650 | SLA Compliance: 71.85% | Downtime: 219.1 hrs
 ```

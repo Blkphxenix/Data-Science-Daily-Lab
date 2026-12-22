@@ -5,7 +5,9 @@
 ![Track](https://img.shields.io/badge/track-Applied%20ML-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/python-Scikit--Learn-3776AB?style=flat)
 ![Audit](https://img.shields.io/badge/powershell-5.1%2B-5391FE?style=flat)
-![Sample](https://img.shields.io/badge/sample-800%20applications-181717?style=flat)
+![Sample](https://img.shields.io/badge/sample-800%20simulated%20applications-181717?style=flat)
+
+> **Datos y Metodología:** Este ejercicio utiliza un dataset sintético de solicitudes de crédito para simular un escenario de riesgo asimétrico (`65% LGD` vs `14% NIM`) y practicar clasificación y calibración de umbrales en `Scikit-Learn`. Las pérdidas y utilidades reportadas corresponden al escenario simulado y no a cartera bancaria real.
 
 ## Contexto del Problema
 
@@ -13,7 +15,7 @@ En originación de crédito digital para consumo y PYMEs, aprobar solicitudes me
 
 ---
 
-## Resultados Cuantitativos
+## Resultados Cuantitativos (Escenario Simulado)
 
 ### 1. Diagnóstico del Portafolio y Segmentos de Riesgo (`n = 800`)
 
@@ -44,7 +46,7 @@ En el split determinístico **80/20** (`Train n = 640`, `29.53%` defaults; `Test
 | **Logística `t = 0.25` (Óptimo Económico)** | `31 / 26 / 96 / 7` | `54.39%` | **`81.58%`** | `0.6526` | **`$95,030.00`** | **`$174,904.00`** |
 | **Logística `t = 0.20` (Conservador)** | `32 / 38 / 84 / 6` | `45.71%` | `84.21%` | `0.5926` | `$83,265.00` | `$158,291.00` |
 
-- Calibrar el punto de corte a **`t = 0.25`** eleva el *Recall* de **`63.16%` a `81.58%`**, recorta la pérdida crediticia de `$158,665.00` a **`$95,030.00`** (**`-40.11%`** frente a `t = 0.50` y **`-75.94%`** frente a aprobar todo) e incrementa la utilidad neta en **`+$31,057.00`** vs. `t = 0.50` (**`+$237,759.00`** vs. escenario sin filtro).
+- En el escenario simulado, calibrar el punto de corte a **`t = 0.25`** eleva el *Recall* de **`63.16%` a `81.58%`** y simula una reducción del **`40.11%`** en la pérdida crediticia modelada (`$158,665.00` → **`$95,030.00`** frente a `t = 0.50`), incrementando la utilidad neta simulada en **`+$31,057.00`**.
 
 ### 3. Principales *Feature Drivers* Estandarizados
 
@@ -86,4 +88,13 @@ python credit_risk_ml_pipeline.py
 
 ```powershell
 powershell -NoProfile -ExecutionPolicy Bypass -File .\credit_risk_audit.ps1
+```
+
+**Salida Verificada del Script:**
+
+```text
+=== LOGISTIC REGRESSION THRESHOLD ECONOMICS ===
+ threshold  tp  fp  tn  fn  precision  recall  f1_score  credit_loss_usd  net_profit_usd
+      0.50  24  12 110  14     0.6667  0.6316    0.6486         158665.0        143847.0
+      0.25  31  26  96   7     0.5439  0.8158    0.6526          95030.0        174904.0
 ```

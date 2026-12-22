@@ -4,7 +4,9 @@
 
 ![Track](https://img.shields.io/badge/track-IT%20Operations%20%26%20Systems-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/PowerShell%205.1%20%7C%20Python-3776AB?style=flat)
-![Sample](https://img.shields.io/badge/sample-650%20incidents%20%7C%2016%20hosts-181717?style=flat)
+![Sample](https://img.shields.io/badge/sample-650%20simulated%20incidents%20%7C%2016%20hosts-181717?style=flat)
+
+> **Datos y Metodología:** Este ejercicio utiliza telemetría de servidores e incidentes ITSM generada sintéticamente para simular un entorno híbrido de práctica en PowerShell y Python. Los indicadores corresponden al escenario simulado y no a infraestructura corporativa real.
 
 ## Contexto del Problema
 
@@ -12,7 +14,7 @@ En infraestructuras híbridas distribuidas entre nube pública (`us-east-1`, `eu
 
 ---
 
-## Resultados Cuantitativos
+## Resultados Cuantitativos (Escenario Simulado)
 
 ### 1. Cumplimiento Global e Impacto del Estado de Parches (`patch_status`)
 
@@ -76,4 +78,10 @@ powershell -ExecutionPolicy Bypass -File .\audit_infrastructure.ps1
 
 ```bash
 python infra_diagnostics.py
+```
+
+**Salida Verificada del Script:**
+
+```text
+Events: 650 | SLA Compliance: 71.85% | Downtime: 219.1 hrs
 ```

@@ -4,7 +4,9 @@
 
 ![Track](https://img.shields.io/badge/track-EDA-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/python-Pandas-3776AB?style=flat)
-![Sample](https://img.shields.io/badge/sample-600%20accounts-181717?style=flat)
+![Sample](https://img.shields.io/badge/sample-600%20simulated%20accounts-181717?style=flat)
+
+> **Datos y Metodología:** Este ejercicio utiliza un dataset generado sintéticamente para simular un escenario realista de retención B2B SaaS en un entorno controlado de práctica en Python/Pandas. Las cifras y conclusiones corresponden a la simulación reproducible y no representan registros reales de clientes o empresas.
 
 ## Contexto del Problema
 
@@ -12,7 +14,7 @@ En modelos de suscripción B2B, analizar únicamente la cancelación de cuentas 
 
 ---
 
-## Resultados Cuantitativos
+## Resultados Cuantitativos (Escenario Simulado)
 
 | Dimensión / Segmento | Muestra (`n`) | Tasa de Churn | Lectura Analítica |
 | :--- | :---: | :---: | :--- |
@@ -46,4 +48,16 @@ En modelos de suscripción B2B, analizar únicamente la cancelación de cuentas 
 
 ```bash
 python churn_eda_pipeline.py
+```
+
+**Salida Verificada del Script:**
+
+```text
+=== EXECUTIVE KPI SUMMARY ===
+  total_accounts: 600
+  churned_accounts: 145
+  logo_churn_pct: 24.17
+  total_mrr_usd: 182612.5
+  mrr_at_risk_usd: 33617.5
+  revenue_churn_pct: 18.41
 ```

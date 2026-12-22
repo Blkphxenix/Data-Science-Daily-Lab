@@ -4,7 +4,9 @@
 
 ![Track](https://img.shields.io/badge/track-Relational%20SQL%20Analytics-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/SQL%20%7C%20CTEs%20%26%20Window%20Functions-336791?style=flat)
-![Sample](https://img.shields.io/badge/sample-720%20bookings%20%7C%20120%20guests%20%7C%205%20properties-181717?style=flat)
+![Sample](https://img.shields.io/badge/sample-720%20simulated%20bookings%20%7C%205%20properties-181717?style=flat)
+
+> **Datos y Metodología:** Este ejercicio utiliza un esquema relacional sintético de 4 tablas para simular reservas hoteleras multi-canal y practicar consultas SQL analíticas (`CTEs`, `NTILE(4)`, `LAG()`, `SUM() OVER`). Los resultados pertenecen al escenario simulado y no a registros reales de una cadena hotelera.
 
 ## Contexto del Problema
 
@@ -25,7 +27,7 @@ dim_guests (120)   ──┘
 
 ---
 
-## Resultados Cuantitativos
+## Resultados Cuantitativos (Escenario Simulado)
 
 ### 1. KPIs Globales y Segmentación RFM (`NTILE(4)`)
 
@@ -101,4 +103,19 @@ Sobre **720 reservas** (`$450,264.94` brutos reservados), se completaron **578 e
 
 ```bash
 python run_sql_analytics.py
+```
+
+**Salida Verificada del Script:**
+
+```json
+{
+  "total_bookings": 720,
+  "completed_stays": 578,
+  "cancellation_rate_pct": 19.72,
+  "booked_gross_revenue": 450264.94,
+  "commission_cost": 36865.35,
+  "net_revenue": 363997.17,
+  "total_leakage_usd": 140750.99,
+  "net_capture_vs_booked_pct": 80.84
+}
 ```

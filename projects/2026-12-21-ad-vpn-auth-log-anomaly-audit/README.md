@@ -4,7 +4,9 @@
 
 ![Track](https://img.shields.io/badge/track-IT%20Operations%20%26%20Systems-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/PowerShell%205.1%20%7C%20Python-3776AB?style=flat)
-![Sample](https://img.shields.io/badge/sample-760%20events%20%7C%2014%20principals-181717?style=flat)
+![Sample](https://img.shields.io/badge/sample-760%20simulated%20events%20%7C%2014%20principals-181717?style=flat)
+
+> **Datos y Metodología:** Este ejercicio utiliza logs de autenticación generados sintéticamente para simular eventos de Active Directory, VPN y Bastion en un laboratorio controlado de PowerShell y Python. Los hallazgos corresponden al escenario simulado y no a registros SIEM de una organización real.
 
 ## Contexto del Problema
 
@@ -12,7 +14,7 @@ En entornos corporativos híbridos que combinan **Active Directory (`AD_Kerberos
 
 ---
 
-## Resultados Cuantitativos
+## Resultados Cuantitativos (Escenario Simulado)
 
 ### 1. Resumen Global e Impacto de Exposición MFA (`mfa_status`)
 
@@ -85,4 +87,10 @@ powershell -ExecutionPolicy Bypass -File .\audit_auth_logs.ps1
 
 ```bash
 python auth_anomaly_diagnostics.py
+```
+
+**Salida Verificada del Script:**
+
+```text
+Events: 760 | Compromises: 95 (12.5%) | Severe Threats: 254 (33.42%) | SLA Compliance: 75.13%
 ```

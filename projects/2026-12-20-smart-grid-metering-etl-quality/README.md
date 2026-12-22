@@ -4,7 +4,9 @@
 
 ![Track](https://img.shields.io/badge/track-ETL%20%26%20Data%20Quality-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/python-Pandas-3776AB?style=flat)
-![Sample](https://img.shields.io/badge/sample-840%20raw%20readings-181717?style=flat)
+![Sample](https://img.shields.io/badge/sample-840%20synthetic%20readings-181717?style=flat)
+
+> **Datos y Metodología:** Este ejercicio utiliza lecturas AMI generadas sintéticamente con anomalías controladas (reintentos duplicados, unidades en texto y picos de multiplicador) para practicar limpieza ETL *Bronze → Silver* en Python/Pandas. Las cifras corresponden a la simulación y no a facturación eléctrica real.
 
 ## Contexto del Problema
 
@@ -12,7 +14,7 @@ Las redes de medición inteligente (*Advanced Metering Infrastructure*, AMI) rec
 
 ---
 
-## Resultados Cuantitativos (Antes vs. Después del ETL)
+## Resultados Cuantitativos (Escenario ETL Simulado)
 
 | Dimensión de Calidad / Métrica | Antes (Raw Bronze) | Después (Clean Silver) | Impacto / Regla Aplicada |
 | :--- | :---: | :---: | :--- |
@@ -48,4 +50,16 @@ Las redes de medición inteligente (*Advanced Metering Infrastructure*, AMI) rec
 
 ```bash
 python etl_smart_grid_pipeline.py
+```
+
+**Salida Verificada del Script:**
+
+```text
+=== SMART-GRID ETL & DATA QUALITY AUDIT ===
+  raw_rows: 840
+  duplicates_removed: 40
+  silver_clean_rows: 659
+  quarantined_rows: 141
+  tukey_3x_iqr_kwh_upper_fence: 9421.66
+  silver_net_usd: 194,915.91
 ```

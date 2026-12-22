@@ -4,7 +4,9 @@
 
 ![Track](https://img.shields.io/badge/track-ETL%20%26%20Data%20Quality-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/python-Pandas-3776AB?style=flat)
-![Sample](https://img.shields.io/badge/sample-780%20raw%20orders-181717?style=flat)
+![Sample](https://img.shields.io/badge/sample-780%20synthetic%20raw%20orders-181717?style=flat)
+
+> **Data & Methodology:** This case study uses a synthetically generated dataset seeded with dirty-data anomalies (duplicates, mixed dates, decimal-shift outliers) to practice *Bronze → Silver* ETL sanitization in Python/Pandas. Figures reflect the simulated scenario and are not actual e-commerce company records.
 
 ## Problem Context
 
@@ -12,7 +14,7 @@ Multi-channel e-commerce integrations (`Web`, `Mobile App`, `Marketplace`) routi
 
 ---
 
-## Quantitative Results (Before vs. After ETL)
+## Quantitative Results (Simulated ETL Scenario)
 
 | Quality Dimension / Metric | Before (Raw Bronze) | After (Clean Silver) | Impact / Applied Rule |
 | :--- | :---: | :---: | :--- |
@@ -47,4 +49,21 @@ Multi-channel e-commerce integrations (`Web`, `Mobile App`, `Marketplace`) routi
 
 ```bash
 python etl_quality_pipeline.py
+```
+
+**Verified Script Console Output:**
+
+```text
+=== ETL & DATA QUALITY AUDIT ===
+  raw_rows: 780
+  duplicates_removed: 30
+  unique_orders_evaluated: 750
+  silver_clean_rows: 636
+  quarantined_rows: 114
+  tukey_3x_iqr_upper_fence_usd: 1031.90
+
+=== SILVER FINANCIAL RECONCILIATION ===
+  gross_revenue_usd: 194,982.71
+  discount_total_usd: 10,590.48
+  net_revenue_usd: 184,392.23
 ```

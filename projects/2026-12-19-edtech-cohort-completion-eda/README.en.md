@@ -4,7 +4,9 @@
 
 ![Track](https://img.shields.io/badge/track-EDA-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/python-Pandas-3776AB?style=flat)
-![Sample](https://img.shields.io/badge/sample-720%20learners-181717?style=flat)
+![Sample](https://img.shields.io/badge/sample-720%20simulated%20learners-181717?style=flat)
+
+> **Data & Methodology:** This case study uses a synthetically generated EdTech cohort dataset designed to simulate onboarding activation, course completion, and refund patterns in Python/Pandas. Figures reflect the simulated scenario and are not actual student records.
 
 ## Problem Context
 
@@ -12,7 +14,7 @@ In cohort-based EdTech platforms, tracking aggregate course completion alone mas
 
 ---
 
-## Quantitative Results
+## Quantitative Results (Simulated Scenario)
 
 | Dimension / Segment | Sample (`n`) | Completion Rate | Refund Rate (`USD`) | Analytical Takeaway |
 | :--- | :---: | :---: | :---: | :--- |
@@ -47,4 +49,17 @@ In cohort-based EdTech platforms, tracking aggregate course completion alone mas
 
 ```bash
 python edtech_cohort_eda.py
+```
+
+**Verified Script Console Output:**
+
+```text
+=== EXECUTIVE KPI SUMMARY ===
+  total_learners: 720
+  completed_learners: 360
+  completion_rate_pct: 50.0
+  refund_requests: 92
+  refund_rate_pct: 12.78
+  gross_tuition_usd: 493030.0
+  refund_exposure_usd: 50292.0
 ```
