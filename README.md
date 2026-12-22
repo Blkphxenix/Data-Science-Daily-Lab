@@ -7,12 +7,12 @@
 ![SQL](https://img.shields.io/badge/SQL-SQLite%20%7C%20T--SQL-336791?style=flat)
 ![License](https://img.shields.io/badge/license-MIT-E60012?style=flat)
 
-Cuaderno de práctica técnica desarrollado por **Julián E. De La Cruz (`@Blkphxenix`)** mientras curso la carrera de **Analítica y Ciencia de Datos en ITLA**.
+Cuaderno de práctica técnica desarrollado por **Julián E. De La Cruz (`@Blkphxenix`)**, egresado de **Analítica y Ciencia de Datos (ITLA)**.
 
 > **Nota sobre los datos y la metodología:** Este repositorio es un **laboratorio de práctica estructurada**, no una colección de consultorías corporativas reales. Cada carpeta utiliza un dataset sintético controlado (fijado por semilla determinística, `545–840` filas) diseñado para inyectar problemas concretos de calidad y modelado (duplicados por reintento, fechas mixtas, errores de punto decimal, llaves foráneas y desbalance de clases). Todas las cifras de las tablas salen directamente de ejecutar el script validador de cada carpeta (`python <script>.py`).
 > - Para ver un análisis sobre un **dataset público real (+30,000 registros)**: [`Anime-Data-Analysis`](https://github.com/Blkphxenix/Anime-Data-Analysis).
 > - Para ver **desarrollo de librería en Python con `pytest` y CI**: [`xlclean`](https://github.com/Blkphxenix/xlclean).
-> - Para ver **archivos `.pbix` nativos de Power BI Desktop**: [`PowerBI-SQL-Analytics-Lab`](https://github.com/Blkphxenix/PowerBI-SQL-Analytics-Lab).
+> - Para ver **modelado Star Schema, medidas DAX, Power Query (`M`) y T-SQL**: [`PowerBI-SQL-Analytics-Lab`](https://github.com/Blkphxenix/PowerBI-SQL-Analytics-Lab).
 
 ---
 

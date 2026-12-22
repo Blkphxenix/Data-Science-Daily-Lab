@@ -7,12 +7,12 @@
 ![SQL](https://img.shields.io/badge/SQL-SQLite%20%7C%20T--SQL-336791?style=flat)
 ![License](https://img.shields.io/badge/license-MIT-E60012?style=flat)
 
-Hands-on technical practice notebook built by **Julián E. De La Cruz (`@Blkphxenix`)** while studying **Data Analytics & Data Science at ITLA**.
+Hands-on technical practice notebook built by **Julián E. De La Cruz (`@Blkphxenix`)**, **Data Analytics & Data Science graduate (ITLA)**.
 
 > **Methodology & Data Transparency Note:** This repository is a **structured practice lab**, not a collection of corporate client engagements. Each folder uses a controlled, seed-reproducible synthetic dataset (`545–840` rows) designed to test specific dirty-data and modeling scenarios (retry duplicates, mixed date strings, decimal-shift outliers, foreign-key integrity, and class imbalance). Every figure in the READMEs comes directly from running the validation script inside each folder (`python <script>.py`).
 > - For an exploratory analysis on a **real public dataset (30,763 records)**: [`Anime-Data-Analysis`](https://github.com/Blkphxenix/Anime-Data-Analysis).
 > - For an **open-source Python library with `pytest` and GitHub Actions CI**: [`xlclean`](https://github.com/Blkphxenix/xlclean).
-> - For **native Power BI Desktop (`.pbix`) workbooks and screenshots**: [`PowerBI-SQL-Analytics-Lab`](https://github.com/Blkphxenix/PowerBI-SQL-Analytics-Lab).
+> - For **Star Schema modeling, DAX measures, Power Query (`M`), and T-SQL**: [`PowerBI-SQL-Analytics-Lab`](https://github.com/Blkphxenix/PowerBI-SQL-Analytics-Lab).
 
 ---
 
