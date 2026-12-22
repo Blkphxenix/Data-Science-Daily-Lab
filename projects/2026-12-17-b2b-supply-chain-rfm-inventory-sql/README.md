@@ -1,5 +1,7 @@
 # B2B Wholesale Supply Chain Inventory & Account RFM Analytics
 
+> **Idioma / Language:** **Español** | [English](./README.en.md)
+
 ![Track](https://img.shields.io/badge/track-Relational%20SQL%20Analytics-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/SQL%20%7C%20CTEs%20%26%20Window%20Functions-336791?style=flat)
 ![Sample](https://img.shields.io/badge/sample-545%20orders%20%7C%2080%20accounts%20%7C%2020%20SKUs-181717?style=flat)

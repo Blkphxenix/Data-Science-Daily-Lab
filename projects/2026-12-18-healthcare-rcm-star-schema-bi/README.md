@@ -1,5 +1,7 @@
 # Healthcare Outpatient Revenue Cycle & Payer Mix Star Schema BI
 
+> **Idioma / Language:** **Español** | [English](./README.en.md)
+
 ![Track](https://img.shields.io/badge/track-Business%20Intelligence-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/Star%20Schema%20%7C%20DAX%20%7C%20SQL-336791?style=flat)
 ![Audit](https://img.shields.io/badge/powershell-5.1%2B-5391FE?style=flat)

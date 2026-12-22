@@ -1,5 +1,7 @@
 # Smart-Grid Commercial Energy Metering & Tariff Billing ETL
 
+> **Idioma / Language:** **Español** | [English](./README.en.md)
+
 ![Track](https://img.shields.io/badge/track-ETL%20%26%20Data%20Quality-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/python-Pandas-3776AB?style=flat)
 ![Sample](https://img.shields.io/badge/sample-840%20raw%20readings-181717?style=flat)

@@ -1,5 +1,7 @@
 # Data Science Daily Lab
 
+> **Idioma / Language:** **Español** | [English](./README.en.md)
+
 ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat)
 ![PowerShell](https://img.shields.io/badge/powershell-5.1%2B-5391FE?style=flat)
 ![License](https://img.shields.io/badge/license-MIT-E60012?style=flat)

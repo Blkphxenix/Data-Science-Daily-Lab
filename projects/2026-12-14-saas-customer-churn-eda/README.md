@@ -1,5 +1,7 @@
 # B2B SaaS Customer Churn & Revenue Retention EDA
 
+> **Idioma / Language:** **Español** | [English](./README.en.md)
+
 ![Track](https://img.shields.io/badge/track-EDA-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/python-Pandas-3776AB?style=flat)
 ![Sample](https://img.shields.io/badge/sample-600%20accounts-181717?style=flat)

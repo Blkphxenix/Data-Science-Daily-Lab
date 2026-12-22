@@ -1,5 +1,7 @@
 # Active Directory, VPN & Bastion Auth Log Anomaly Audit
 
+> **Idioma / Language:** **Español** | [English](./README.en.md)
+
 ![Track](https://img.shields.io/badge/track-IT%20Operations%20%26%20Systems-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/PowerShell%205.1%20%7C%20Python-3776AB?style=flat)
 ![Sample](https://img.shields.io/badge/sample-760%20events%20%7C%2014%20principals-181717?style=flat)

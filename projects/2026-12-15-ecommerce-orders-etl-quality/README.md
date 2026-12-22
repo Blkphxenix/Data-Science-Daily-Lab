@@ -1,5 +1,7 @@
 # E-Commerce Order & Payment Reconciliation ETL
 
+> **Idioma / Language:** **Español** | [English](./README.en.md)
+
 ![Track](https://img.shields.io/badge/track-ETL%20%26%20Data%20Quality-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/python-Pandas-3776AB?style=flat)
 ![Sample](https://img.shields.io/badge/sample-780%20raw%20orders-181717?style=flat)

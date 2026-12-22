@@ -1,5 +1,7 @@
 # FinTech Credit Default Risk Scoring & Threshold Optimization ML
 
+> **Idioma / Language:** **Español** | [English](./README.en.md)
+
 ![Track](https://img.shields.io/badge/track-Applied%20ML-E60012?style=flat)
 ![Stack](https://img.shields.io/badge/python-Scikit--Learn-3776AB?style=flat)
 ![Audit](https://img.shields.io/badge/powershell-5.1%2B-5391FE?style=flat)
