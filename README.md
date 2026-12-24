@@ -32,7 +32,7 @@ Cuaderno de práctica técnica desarrollado por **Julián E. De La Cruz (`@Blkph
 
 ---
 
-## Catálogo de Prácticas (10 Escenarios Simulados Completados)
+## Catálogo de Prácticas (11 Escenarios Simulados Completados)
 
 | # | Fecha | Caso Práctico | Área | Herramientas | Qué se practicó y resultado simulado |
 | :-: | :---: | :--- | :---: | :--- | :--- |
@@ -46,6 +46,7 @@ Cuaderno de práctica técnica desarrollado por **Julián E. De La Cruz (`@Blkph
 | **08** | `2026-12-20` | [Smart-Grid Commercial Energy Metering & Tariff Billing ETL](./projects/2026-12-20-smart-grid-metering-etl-quality/) | `ETL` | `Python` · `Pandas` | Limpieza sobre `840` lecturas AMI sintéticas: extracción de unidades (`kWh`/`$`), descarte de `40` reintentos duplicados, cuarentena de *outliers* de multiplicador e imputación de factor de potencia. |
 | **09** | `2026-12-21` | [Active Directory, VPN & Bastion Auth Log Anomaly Audit](./projects/2026-12-21-ad-vpn-auth-log-anomaly-audit/) | `IT` | `PowerShell` · `Python` | Auditoría sobre `760` eventos SIEM simulados: reglas de detección para *legacy MFA bypass*, ráfagas de fuerza bruta, viaje imposible (`>850 km/h`) y tiempos de contención SLA. |
 | **10** | `2026-12-22` | [Hospitality Revenue Management, Channel Net Yield & Guest RFM Analytics](./projects/2026-12-22-hospitality-revpar-channel-rfm-sql/) | `SQL` | `SQL` · `Python` | Modelo relacional hotelero simulado (`720` reservas): segmentación RFM con `NTILE(4)`, ventana `LAG()` y aislamiento Pareto de fuga simulada por comisiones y cancelaciones OTA. |
+| **11** | `2026-12-24` | [Industrial Predictive Maintenance & Downtime Risk ML](./projects/2026-12-24-industrial-predictive-maintenance-ml/) | `ML` | `Scikit-Learn` · `Python` | Sobre `850` ciclos IIoT sintéticos (`0.9278 ROC-AUC`), simuló una reducción del `45.20%` en costo total de mantenimiento y paros al optimizar el umbral de `t=0.50` a `t=0.10`. |
 
 ---
 

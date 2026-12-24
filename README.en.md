@@ -32,7 +32,7 @@ Hands-on technical practice notebook built by **Julián E. De La Cruz (`@Blkphxe
 
 ---
 
-## Practice Catalog (10 Simulated Exercises Completed)
+## Practice Catalog (11 Simulated Exercises Completed)
 
 | # | Date | Practice Case | Track | Tools | What Was Practiced & Simulated Result |
 | :-: | :---: | :--- | :---: | :--- | :--- |
@@ -46,6 +46,7 @@ Hands-on technical practice notebook built by **Julián E. De La Cruz (`@Blkphxe
 | **08** | `2026-12-20` | [Smart-Grid Commercial Energy Metering & Tariff Billing ETL](./projects/2026-12-20-smart-grid-metering-etl-quality/README.en.md) | `ETL` | `Python` · `Pandas` | Sanitized `840` synthetic AMI meter readings: stripped embedded units (`kWh`/`$`), removed `40` gateway retries, quarantined multiplier spikes, and imputed power-factor medians. |
 | **09** | `2026-12-21` | [Active Directory, VPN & Bastion Auth Log Anomaly Audit](./projects/2026-12-21-ad-vpn-auth-log-anomaly-audit/README.en.md) | `IT` | `PowerShell` · `Python` | Audited `760` simulated SIEM auth events: built detection logic for legacy MFA bypasses, brute-force bursts, impossible-travel logins (`>850 km/h`), and SLA response delays. |
 | **10** | `2026-12-22` | [Hospitality Revenue Management, Channel Net Yield & Guest RFM Analytics](./projects/2026-12-22-hospitality-revpar-channel-rfm-sql/README.en.md) | `SQL` | `SQL` · `Python` | 4-table simulated hotel schema (`720` bookings): guest RFM scoring via `NTILE(4)`, `LAG()` monthly trends, and Pareto isolation of simulated OTA commission & cancellation leakage. |
+| **11** | `2026-12-24` | [Industrial Predictive Maintenance & Downtime Risk ML](./projects/2026-12-24-industrial-predictive-maintenance-ml/README.en.md) | `ML` | `Scikit-Learn` · `Python` | Across `850` synthetic IIoT cycles (`0.9278 ROC-AUC`), simulated a `45.20%` reduction in total maintenance and breakdown cost by optimizing the decision cutoff (`t=0.50` → `t=0.10`). |
 
 ---
 

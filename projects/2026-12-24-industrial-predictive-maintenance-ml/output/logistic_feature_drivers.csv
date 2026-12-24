@@ -1,0 +1,15 @@
+feature,beta_log_odds,odds_ratio
+num__alarm_count_7d,0.8446,2.327
+num__operating_hours_since_pm,0.8281,2.289
+num__spindle_temp_c,0.7379,2.092
+cat__asset_class_Rotary_Compressor,-0.5321,0.587
+cat__asset_class_Packaging_Robot,-0.5017,0.606
+num__vibration_rms_mms,0.4663,1.594
+num__motor_current_amp,0.3753,1.455
+num__oil_pressure_bar,-0.3644,0.695
+cat__pm_tier_Reactive_Deferred,0.3475,1.416
+cat__pm_tier_Scheduled_Standard,0.2793,1.322
+num__thermal_wear_index,0.2697,1.31
+num__shift_load_pct,0.103,1.108
+num__ambient_humidity_pct,-0.0617,0.94
+cat__asset_class_Hydraulic_Press,0.0005,1.0

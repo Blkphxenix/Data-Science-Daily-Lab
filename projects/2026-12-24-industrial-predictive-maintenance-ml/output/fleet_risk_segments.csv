@@ -1,0 +1,14 @@
+segment,cycles_n,failures_n,failure_rate_pct,breakdown_exposure_usd
+Total_Fleet,850,290,34.12,1451284.47
+Tier_Condition_Based,295,44,14.92,221869.81
+Tier_Scheduled_Standard,382,148,38.74,746853.7
+Tier_Reactive_Deferred,173,98,56.65,482560.96
+Wear_0_250h,114,2,1.75,11093.62
+Wear_251_450h,310,36,11.61,182429.19
+Wear_451_650h,322,163,50.62,817343.67
+Wear_651h_plus,104,89,85.58,440417.99
+Alarms_0,353,51,14.45,245000.54
+Alarms_1_2,402,165,41.04,829129.36
+Alarms_3_plus,95,74,77.89,377154.57
+Vib_under_5_5,497,81,16.3,388365.72
+Vib_5_5_plus,353,209,59.21,1062918.75
