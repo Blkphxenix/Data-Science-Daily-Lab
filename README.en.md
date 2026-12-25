@@ -2,10 +2,13 @@
 
 > **Language:** [Español](./README.md) | **English**
 
+![Status](https://img.shields.io/badge/status-paused-F59E0B?style=flat)
 ![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat)
 ![PowerShell](https://img.shields.io/badge/powershell-5.1%2B-5391FE?style=flat)
 ![SQL](https://img.shields.io/badge/SQL-SQLite%20%7C%20T--SQL-336791?style=flat)
 ![License](https://img.shields.io/badge/license-MIT-E60012?style=flat)
+
+> **Repository Status — Paused:** This lab has completed its initial **11-case series** and is **temporarily paused** while active development focuses on deeper end-to-end projects such as the Python library [`xlclean`](https://github.com/Blkphxenix/xlclean) and [`PowerBI-SQL-Analytics-Lab`](https://github.com/Blkphxenix/PowerBI-SQL-Analytics-Lab).
 
 Hands-on technical practice notebook built by **Julián E. De La Cruz (`@Blkphxenix`)**, **Data Analytics & Data Science graduate (ITLA)**.
 
